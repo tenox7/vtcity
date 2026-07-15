@@ -27,9 +27,9 @@ typedef struct {
 #define SPRITE_TILE(n) (960 + (n))	/* VT_NTILE + index, see vt_tiles.h */
 
 static ToolBtn toolbar[] = {
-  /* row 0: zones            */ { residentialState, 'R', "R",  244 },
-                                { commercialState,  'C', "C",  427 },
-                                { industrialState,  'I', "I",  616 },
+  /* row 0: zones            */ { residentialState, 'R', "R",  249 },	/* house */
+                                { commercialState,  'C', "C",  436 },	/* storefront */
+                                { industrialState,  'I', "I",  625 },	/* factory + stack */
   /* row 1: services + query */ { fireState,        'F', "F",  765 },
                                 { queryState,       'Q', "??", -1  },
                                 { policeState,      'P', "P",  774 },

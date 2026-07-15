@@ -110,24 +110,23 @@ vt_draw_toolbar(SimView *view)
   ToolbarW = 12;
   vt_fill(top, 0, ToolbarW, height, ' ', VT_CS_ASCII, 0);
 
-  /* the tool grid: hotkey letter + a tile of the game art per button
-   * ("R" + the res zone marker, plane sprite for the airport, ...);
-   * the selected button is drawn dark (non-inverted), like the cursor */
+  /* the tool grid: each button is a tile of the game art -- a villa for
+   * residential, a store for commercial, the plane sprite for the airport --
+   * so the palette reads as little pictures.  Query has no tile and shows
+   * its "?" code.  The selected button is drawn dark (non-inverted), like
+   * the map cursor. */
   idx = 0;
   for (r = 0; r < ngr && 1 + r < height; r++) {
     int rl = vt_toolbar_rowlen(r);
     for (c = 0; c < rl; c++, idx++) {
       int sel = (view->tool_state == vt_toolbar_state(idx));
       int tile = vt_toolbar_tile(idx);
-      int bx = c * 4, by = top + 1 + r;
-      cell[0] = vt_toolbar_key(idx);
-      cell[1] = 0;
-      vt_puts(by, bx, cell, sel ? (VA_REV | VA_BOLD) : 0);
+      int bx = 1 + c * 3, by = top + 1 + r;
       if (tile >= 0) {
-	vt_tile(by, bx + 1, tile, (sel ? VA_REV : 0) | VA_UI);
+	vt_tile(by, bx, tile, (sel ? VA_REV : 0) | VA_UI);
       } else {
 	sprintf(cell, "%-2s", vt_toolbar_code(idx));
-	vt_putn(by, bx + 1, cell, 2, sel ? VA_BOLD : (VA_REV | VA_BOLD));
+	vt_putn(by, bx, cell, 2, sel ? VA_BOLD : (VA_REV | VA_BOLD));
       }
     }
   }
