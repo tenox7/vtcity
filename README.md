@@ -85,10 +85,6 @@ kowloon, with a notice popping up over the editor:
 
 ![kowloon](screenshots/kowloon.png)
 
-deadwood, a Dec 1900 frontier grid on the riverbank:
-
-![deadwood](screenshots/deadwood.png)
-
 radial:
 
 ![radial](screenshots/radial.png)
