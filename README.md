@@ -81,7 +81,7 @@ Pixel-exact VT420 captures, taken with the
 [ezalb](https://github.com/tenox7/ezalb) emulator running the original DEC
 firmware ROM.
 
-kowloon:
+kowloon, with a notice popping up over the editor:
 
 ![kowloon](screenshots/kowloon.png)
 
