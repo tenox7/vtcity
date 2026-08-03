@@ -6,6 +6,8 @@ VT420, VT520 — using **DRCS downloadable character sets**.  Every map tile is
 drawn as two adjacent soft-font characters carrying the ORIGINAL 2-bit
 Micropolis tile bitmaps: one 16×16 tile splits into two 8×16 halves.
 
+![kamakura on a VT420](screenshots/kamakura.png)
+
 The terminal's 94 DRCS slots are managed as a **streaming glyph cache**: tile
 art is downloaded on demand, one DECDLD character (~40 bytes) at a time as the
 map scrolls, most-needed first, and cells whose glyph is still queued borrow
@@ -72,6 +74,28 @@ Try the soft font on your terminal without running the game:
 | space           | pause · `0`–`3` set speed |
 | Esc / F10 / Do  | menu bar |
 | `g`             | new city · `q` quit |
+
+## Screenshots
+
+Pixel-exact VT420 captures, taken with the
+[ezalb](https://github.com/tenox7/ezalb) emulator running the original DEC
+firmware ROM.
+
+The overview map (`m`) rendered in plain text alongside the tile editor:
+
+![overview map](screenshots/overview.png)
+
+kowloon, with a notice popping up over the editor:
+
+![kowloon](screenshots/kowloon.png)
+
+deadwood, a Dec 1900 frontier grid on the edge of the forest:
+
+![deadwood](screenshots/deadwood.png)
+
+radial:
+
+![radial](screenshots/radial.png)
 
 ## Legal
 
