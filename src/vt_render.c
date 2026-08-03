@@ -68,20 +68,21 @@ int ToolbarW = 12;
 extern char *cityClassStr[6];		/* w_eval.c */
 extern int makeDollarDecimalStr(char *numStr, char *dollarStr);
 
-/* one RCI demand row: "R[++++  ]" demand / "C[----  ]" surplus */
+/* one RCI demand row: centre-zero gauge, demand grows right of the axis,
+ * surplus left; solid reverse-video bar over a dotted track */
 static void
 demand_row(int y, int x, char lbl, int valve)
 {
-  int v = valve / 100, n = (v < 0) ? -v : v, k;
-  char buf[12];
+  int n = valve / 150, k;		/* full half-bar at ±600, like before */
 
-  if (n > 6) n = 6;
-  buf[0] = lbl;
-  buf[1] = '[';
-  for (k = 0; k < 6; k++) buf[2 + k] = (k < n) ? (v >= 0 ? '+' : '-') : ' ';
-  buf[8] = ']';
-  buf[9] = 0;
-  vt_puts(y, x, buf, 0);
+  if (n > 4) n = 4;
+  if (n < -4) n = -4;
+  vt_put(y, x, lbl, VT_CS_ASCII, VA_BOLD);
+  for (k = -4; k <= 4; k++)
+    vt_put(y, x + 5 + k, VG_DOT, VT_CS_GFX, 0);
+  vt_put(y, x + 5, VG_VLINE, VT_CS_GFX, 0);
+  for (k = 1; k <= (n < 0 ? -n : n); k++)
+    vt_put(y, x + 5 + (n < 0 ? -k : k), ' ', VT_CS_ASCII, VA_REV);
 }
 
 /* one info-block line, clipped to the panel (bot = first row below it) */
@@ -93,7 +94,7 @@ info_line(int y, int x, char *s, int bot, int attr)
 }
 
 /*
- * The left panel: tool grid (3 columns of 2-char codes, selected in reverse)
+ * The left panel: tool grid (3 columns of tile-art buttons, selection >< )
  * and a 13-line info block -- tool name + cost, RCI demand, cursor, speed,
  * city stats.  The block is pulled up so it fits above the status line even
  * on a 24-row terminal; on short screens the tail clips, never the grid.
@@ -113,8 +114,9 @@ vt_draw_toolbar(SimView *view)
   /* the tool grid: each button is a tile of the game art -- a villa for
    * residential, a store for commercial, the plane sprite for the airport --
    * so the palette reads as little pictures.  Query has no tile and shows
-   * its "?" code.  The selected button is drawn dark (non-inverted), like
-   * the map cursor. */
+   * its "?" code.  The selected button is bright, flanked by >< markers
+   * (reverse video is unreadable on glyph art, and bold alone can be too
+   * subtle). */
   idx = 0;
   for (r = 0; r < ngr && 1 + r < height; r++) {
     int rl = vt_toolbar_rowlen(r);
@@ -123,10 +125,14 @@ vt_draw_toolbar(SimView *view)
       int tile = vt_toolbar_tile(idx);
       int bx = 1 + c * 3, by = top + 1 + r;
       if (tile >= 0) {
-	vt_tile(by, bx, tile, (sel ? VA_REV : 0) | VA_UI);
+	vt_tile(by, bx, tile, (sel ? VA_BOLD : 0) | VA_UI);
       } else {
 	sprintf(cell, "%-2s", vt_toolbar_code(idx));
-	vt_putn(by, bx, cell, 2, sel ? VA_BOLD : (VA_REV | VA_BOLD));
+	vt_putn(by, bx, cell, 2, sel ? VA_BOLD : 0);
+      }
+      if (sel) {
+	vt_put(by, bx - 1, '>', VT_CS_ASCII, VA_BOLD);
+	vt_put(by, bx + 2, '<', VT_CS_ASCII, VA_BOLD);
       }
     }
   }

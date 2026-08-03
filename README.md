@@ -81,11 +81,7 @@ Pixel-exact VT420 captures, taken with the
 [ezalb](https://github.com/tenox7/ezalb) emulator running the original DEC
 firmware ROM.
 
-The overview map (`m`) rendered in plain text alongside the tile editor:
-
-![overview map](screenshots/overview.png)
-
-kowloon, with a notice popping up over the editor:
+kowloon:
 
 ![kowloon](screenshots/kowloon.png)
 
