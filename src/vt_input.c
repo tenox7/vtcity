@@ -36,7 +36,7 @@ static ToolBtn toolbar[] = {
                                 { policeState,      'P', "P",  774 },
   /* row 2: utilities        */ { wireState,        'W', "W",  218 },
                                 { dozeState,        'B', "B",  44  },
-                                { parkState,        'K', "\"", 840 },
+                                { parkState,        'K', "\"", 40  },
   /* row 3: transport        */ { rrState,          'L', "RR", 226 },
                                 { roadState,        'O', "RO", 66  },
   /* row 4: big buildings    */ { stadiumState,     'S', "ST", 784 },

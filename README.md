@@ -85,7 +85,7 @@ kowloon:
 
 ![kowloon](screenshots/kowloon.png)
 
-deadwood, a Dec 1900 frontier grid on the edge of the forest:
+deadwood, a Dec 1900 frontier grid on the riverbank:
 
 ![deadwood](screenshots/deadwood.png)
 
