@@ -1,0 +1,290 @@
+; VT City tile art -- page 8 of 11, tiles 752..845.
+;
+; Edit visually:  vtfontmaker glyphs/tiles-08.vtfont   (needs a VT525 or compatible)
+; Space toggles a pixel, F10 opens the menu, then save.  Rebake all
+; pages into the game with:  make tileset && make
+;
+; This page's glyphs (the char is what vtfontmaker shows you):
+;   glyph  1  char '!'  = tile 752  coal plant lot
+;   glyph  2  char '"'  = tile 753  coal plant lot
+;   glyph  3  char '#'  = tile 754  coal plant lot
+;   glyph  4  char '$'  = tile 755  coal plant lot
+;   glyph  5  char '%'  = tile 756  coal plant lot
+;   glyph  6  char '&'  = tile 757  coal plant lot
+;   glyph  7  char '''  = tile 758  coal plant lot
+;   glyph  8  char '('  = tile 759  coal plant lot
+;   glyph  9  char ')'  = tile 760  coal plant lot
+;   glyph 10  char '*'  = tile 761  fire station lot
+;   glyph 11  char '+'  = tile 762  fire station lot
+;   glyph 12  char ','  = tile 763  fire station lot
+;   glyph 13  char '-'  = tile 764  fire station lot
+;   glyph 14  char '.'  = tile 765  fire station
+;   glyph 15  char '/'  = tile 766  fire station lot
+;   glyph 16  char '0'  = tile 767  fire station lot
+;   glyph 17  char '1'  = tile 768  fire station lot
+;   glyph 18  char '2'  = tile 769  fire station lot
+;   glyph 19  char '3'  = tile 770  police station lot
+;   glyph 20  char '4'  = tile 771  police station lot
+;   glyph 21  char '5'  = tile 772  police station lot
+;   glyph 22  char '6'  = tile 773  police station lot
+;   glyph 23  char '7'  = tile 774  police station
+;   glyph 24  char '8'  = tile 775  police station lot
+;   glyph 25  char '9'  = tile 776  police station lot
+;   glyph 26  char ':'  = tile 777  police station lot
+;   glyph 27  char ';'  = tile 778  police station lot
+;   glyph 28  char '<'  = tile 779  stadium lot
+;   glyph 29  char '='  = tile 780  stadium lot
+;   glyph 30  char '>'  = tile 781  stadium lot
+;   glyph 31  char '?'  = tile 782  stadium lot
+;   glyph 32  char '@'  = tile 783  stadium lot
+;   glyph 33  char 'A'  = tile 784  stadium
+;   glyph 34  char 'B'  = tile 785  stadium lot
+;   glyph 35  char 'C'  = tile 786  stadium lot
+;   glyph 36  char 'D'  = tile 787  stadium lot
+;   glyph 37  char 'E'  = tile 788  stadium lot
+;   glyph 38  char 'F'  = tile 789  stadium lot
+;   glyph 39  char 'G'  = tile 790  stadium lot
+;   glyph 40  char 'H'  = tile 791  stadium lot
+;   glyph 41  char 'I'  = tile 792  stadium lot
+;   glyph 42  char 'J'  = tile 793  stadium lot
+;   glyph 43  char 'K'  = tile 794  stadium lot
+;   glyph 44  char 'L'  = tile 795  stadium lot
+;   glyph 45  char 'M'  = tile 796  stadium lot
+;   glyph 46  char 'N'  = tile 797  stadium lot
+;   glyph 47  char 'O'  = tile 798  stadium lot
+;   glyph 48  char 'P'  = tile 799  stadium lot
+;   glyph 49  char 'Q'  = tile 800  stadium (in use)
+;   glyph 50  char 'R'  = tile 801  stadium lot
+;   glyph 51  char 'S'  = tile 802  stadium lot
+;   glyph 52  char 'T'  = tile 803  stadium lot
+;   glyph 53  char 'U'  = tile 804  stadium lot
+;   glyph 54  char 'V'  = tile 805  stadium lot
+;   glyph 55  char 'W'  = tile 806  stadium lot
+;   glyph 56  char 'X'  = tile 807  stadium lot
+;   glyph 57  char 'Y'  = tile 808  stadium lot
+;   glyph 58  char 'Z'  = tile 809  stadium lot
+;   glyph 59  char '['  = tile 810  stadium lot
+;   glyph 60  char '\'  = tile 811  nuclear plant lot
+;   glyph 61  char ']'  = tile 812  nuclear plant lot
+;   glyph 62  char '^'  = tile 813  nuclear plant lot
+;   glyph 63  char '_'  = tile 814  nuclear plant lot
+;   glyph 64  char '`'  = tile 815  nuclear plant lot
+;   glyph 65  char 'a'  = tile 816  nuclear power plant
+;   glyph 66  char 'b'  = tile 817  nuclear plant lot
+;   glyph 67  char 'c'  = tile 818  nuclear plant lot
+;   glyph 68  char 'd'  = tile 819  nuclear plant lot
+;   glyph 69  char 'e'  = tile 820  nuclear plant lot
+;   glyph 70  char 'f'  = tile 821  nuclear plant lot
+;   glyph 71  char 'g'  = tile 822  nuclear plant lot
+;   glyph 72  char 'h'  = tile 823  nuclear plant lot
+;   glyph 73  char 'i'  = tile 824  nuclear plant lot
+;   glyph 74  char 'j'  = tile 825  nuclear plant lot
+;   glyph 75  char 'k'  = tile 826  nuclear plant lot
+;   glyph 76  char 'l'  = tile 827  no-power bolt
+;   glyph 77  char 'm'  = tile 828  drawbridge, open (horiz)
+;   glyph 78  char 'n'  = tile 829  drawbridge, open (horiz)
+;   glyph 79  char 'o'  = tile 830  drawbridge, open (horiz)
+;   glyph 80  char 'p'  = tile 831  drawbridge, open (horiz)
+;   glyph 81  char 'q'  = tile 832  airport radar (anim)
+;   glyph 82  char 'r'  = tile 833  airport radar (anim)
+;   glyph 83  char 's'  = tile 834  airport radar (anim)
+;   glyph 84  char 't'  = tile 835  airport radar (anim)
+;   glyph 85  char 'u'  = tile 836  airport radar (anim)
+;   glyph 86  char 'v'  = tile 837  airport radar (anim)
+;   glyph 87  char 'w'  = tile 838  airport radar (anim)
+;   glyph 88  char 'x'  = tile 839  airport radar (anim)
+;   glyph 89  char 'y'  = tile 840  fountain (anim)
+;   glyph 90  char 'z'  = tile 841  fountain (anim)
+;   glyph 91  char '{'  = tile 842  fountain (anim)
+;   glyph 92  char '|'  = tile 843  fountain (anim)
+;   glyph 93  char '}'  = tile 844  industry flag (anim)
+;   glyph 94  char '~'  = tile 845  industry flag (anim)
+P1;1;0;16;0;2;16;0{ @
+PG???????????HcQ/Ca???????????HcQ/@????????????HCA
+;
+~??~TiT~?T?T?~Ti/~??~TiT~?T?T?~Ti/N??NDIDN???@?FFD
+;
+T~?P???Gow[MFB@?/t^OOOOOPOOPOOOoO/CEDCCEDCCEDCA@??
+;
+????~^???cQH????/GCA|?????cQH??wc/I??N?@@N?CAH??H@
+;
+???????????_OKQh/]r^_^p]????cQH?~/@G@@H??G??G?AH?N
+;
+~??~TiT~??i???_O/~??~tidbqaqaiaqy/NGGGGKIGKGGGGGGG
+;
+G[GCA????i??????/yiaaqaqaaiaqaiaa/GGGGGGGGGGGGGGGG
+;
+i??~???NwyHGyxGy/QIeb___?@@?_`xwx/GGGGGGN?GG?NGGGG
+;
+xGyxGIHGyxGIHw?~/`_``_???@`___~?~/GGGGN?GG?NGGGGGN
+;
+~@@PhPh@@D@@@@@@/~?S@shCi~BBRjRBB/N?D?NI?IN??GKCCC
+;
+@@@@@@@ThPH@@@@@/BRjRBBBRBRrBBBB~/CCCCCCCCCCCCCCCF
+;
+@pPPPPPPPPPp@@@~/~@BBB???ZZZ~???~/FCFFK???G??NGGGN
+;
+~?T?~iOiViTi~?~B/~?T?~jTiTiTi~?~?/N?D?NMNIDIDIN?N?
+;
+xzXZXZXB@zxZXr`B/~~KKKK???~~???~~/FF???????FFEEB@?
+;
+@j~?~??????{CCC~/?i~?~EEUEEeF}}?~/?IN?N??CA@??NN?N
+;
+~?T?~jTiTiTIFCDD/~?D?^YTQPoWS]T^t/NGGIGGGGGNGGGGGN
+;
+DDDDtll\LDDDDDDD/^tRpWS]T^t^TRPOw/GIGNGGGGGNGGGGGG
+;
+DdTKF?O?G???~~?~/\TPPTPPTPPHDB@?~/GGGGGGGGGGGGGGGN
+;
+~@pPpH@@@@@P`P@@/~OFSfoW{C{m|k|{i/ND?NDIDN?NININNI
+;
+@`ppppxtpxtppppp/Ti~???{{KKK{w??{/DIN???NNEEEFB??N
+;
+pppppppppp@@@@@~/{KKWo_??~~k{k{?~/N???NN??NNININ?N
+;
+~T?~TiT~?~i~i~~i/~T?~Tit^OVUVUV^I/N@?FFDCCCDCCDCCD
+;
+Ti~???NN???????N/DQ@DP@DP`d``dP@D/CCLCEDEDCCEDCELC
+;
+NKKEB@??~~i~i~?~/P@DP@TXTRTUVq^?~/CDCCDCCDCCA@???N
+;
+~???CISI??ogsyQa/~???CICI?~??@wHx/NGLGGGGGGNGGGNGJ
+;
+QQqBrRRRRRRRRRqA/@pp?pp@@NN@NN@@_/IJJIJJIIIIIIIIIJ
+;
+qQaAACGo?ISiSA?~/``xHw???~?_O_??~/JJJGNGGGNGIHIGGN
+;
+~@j@``j`t`j`t`jt/FCECF???O??O??O?/N@J@N???????????
+;
+~???~@J@T@j@T@j`/?O??~?i?T?awKA`o/????N?A?KBN@KBHF
+;
+TPJHDDfbbbbbbbFD/gcQQHHccccccCGHP/HCABD@C?C?C?D@AA
+;
+DHJPT`j@P@j@T@j~/QaCKw_@E\_i?P?i~/CG@FNBBK?BM?D?IN
+;
+~?i?~???A??A??A?/~?i?~???C??C??C?/N?I?N???G??G??G?
+;
+?A??vSuNW?~~@{zE/????~?~?Z?~~?~~?/?G??LDLAJ?NN?NN?
+;
+xXhXhXhXhXhXhXhX/~Si?iSiSiSiSi?iS/NDI?IDADADADI?ID
+;
+x@FwB{?@}?~?T?i~/~??~?~??~?~?T?i~/N??N?N??N?N?D?IN
+;
+~?g?~???????????/~?i?~???@??@??@?/N?I?N???A??A??A?
+;
+????~?~?l?~~?~~?/?@??|D|Al?~~?^no/?A??N?N?@GFNFGH@
+;
+~Ti?iTiTiTiTi?iT/~pioipipipipioip/AEIIAIAIAIAIAIII
+;
+~??~?~??~?~?T?i~/~?oN_^??~?~?T?i~/EEBKJ?GE@MB?D?IN
+;
+pPpPP_??O??O??O?/~?i?toZQss[s{???/NGINMJJNMJJMN???
+;
+?O??~?N]`CO@ALZz/?{CSFGYOPMg[|_C?/?NGLGHJHLHIGKGHH
+;
+xQedHHRQQQQQPHHC/@PAAdDMIIIIIiILd/IIMKKKKKLKMIIHHG
+;
+ebPZnrxKF?i?T?i~/sYMFV@G?T?i?P?i~/KGIGLGIGLGGGLGIN
+;
+~@j@``j`t`j`t`jt/FCECF??oo??ouEuo/N@J@N??@LK?LL?LL
+;
+~???~@j@T@j@T@j`/?oo?~Oi?S?awkIl{/?LL?NGA?KBN@KFJF
+;
+Tpjh\d~njrnzrzNd/inqQLxefk~c}T[zS/HEABDDCBCICCD@BB
+;
+lXzPT`z@P@j@T@j~/^vF\{hlU\_i?P?i~/DH@NNFFM@BM?D?IN
+;
+~?i?~???xx?xx?xx/~?i?~??MM?MM_?MM/N?I?N??FF?FF?F?F
+;
+?xx?v]vNW?~~R{zE/?MM?~S~?Z?~~i~~?/F?F?LDNAJ?NNENN?
+;
+xXlXhZh\lXhXh\lX/~Si?iSiSiSiSi?iS/NDI?IDADADADI?ID
+;
+xdFwB|tH}D~?P?i~/~C?~?~Ji~?~?T?i~/NAGN?NILN?N?D?AN
+;
+~?g?~??Ff_Ff_Ff_/~?i?~??wzBwzBwzJ/N?I?N??KK??KK?KK
+;
+Ff_G~?~?l?~~a~~?/?zz?|D~Bl?~~G^no/?KK?N?N?@GFNFKND
+;
+~Ti?iTiTiTiTi?iT/~pioipipipipioip/AEIIAIEMAIAIAIII
+;
+~??~?~xs~?~?T?i~/~?oN_^Zs~C~?T?i~/FMBKJ?ME@MB?D?IN
+;
+pPpPP_?@\[?\\?\\/~?i?toZQss[t{??w/NGINMJJNMJJMN???
+;
+?\\?~?N]`CO@ALZz/w|CSFGYOPMg[|_C?/?NGLGHJHLHIGKGHH
+;
+x]mfHz^yUuYYzHjf/@PAAdDMIJNIJiILf/IIMKKKKKLKMIIHHG
+;
+}jtZnrxKF?i?T?i~/sYMFV@G?T?i?S?i~/KGIGLGIGLGGGLGIN
+;
+OG_G_G_oOOOOOOOO/T?i{U~i~TDTTTTTT/D?INDNINDDDCLFF@
+;
+OOOOOOwW[CMAVBjB/ttTt\~j?D?i?T?g?/D?D?D@EGD?A?C?I?
+;
+VBME[[woOOOOoWkC/T?a?T?j~}p\~T?G?/D?G?D?MFF?D@FGI?
+;
+UAjBVBJBVEm[w_?_/T?g?D?i?T?g?T~Ui/D?G?D?A?C?I?LFJI
+;
+T_A~T~i~TPT~@A??/Ti_~T~i~PTTTUWq_/DIGNDNINDDDDCD@L
+;
+??@?G??@bAEclWyW/???_?????__oWUTT/DDEEEEEED@DDDDCD
+;
+[wECFB@?@?G??@bA/DTUWq_???_?????_/DL@DDDD@EEEEEEDD
+;
+DciW|WYWTS}BT?Ai/_oWUTDTTST~?P?Li/DDDDD@DDCDN?@?CI
+;
+Tii^\VqPTPtPxTj~/TiT?@???D?i?~Ti~/DID???????I?NDIN
+;
+?OwSCCGgOgGCCcw?/??_ZCIPcMcPICZ`?/??BCCCAA@AACCCB?
+;
+?~DDDDDDDDDDDdDD/?~?????GCAFA`___/?N??????????NAEA
+;
+DDDDD|pHTBj????i/_____~i?@?????@i/BAEEDCCCCCCCCCDN
+;
+Ti@i??????i?NtI~/TITA`ogcsckscvVM/DICHCICGCGCGDGCI
+;
+eeeeeeeeeeeeeeee/ABABBABABABABABA/DIDICICICGCICICI
+;
+eb__________~?[[/DGUJQJQJQJ^PPOOO/CGCICGCICICGCGCI
+;
+?[[?????ooowGGG~/O}]o]]OOUUU^???~/DGDGDIDICIDICI?N
+;
+_WCaA@@p`@`QICW_/^_??`QKN^@ACG?_^/?@ADCGGGGGGCCA@?
+;
+~jDiTgTity|}~~~~/~ity|}~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+~~~~~~~~~~~~~~^N/~~~~~~~~^nVJTiT?/NNNNFJDI@IDIDILM
+;
+J@a?G?a_wWmUnVnV/a_wWmUjTiTgTgTiT/NNNLKMNNNNNLKMNN
+;
+~~~~~~~~~~~~~^nF/~~~~~~~^nFJ@a?G?/NNNFJ@A?G?A?GGMM
+;
+@@@@@@@`@`PXXH@@/???GCy\A@AC?????/DJDJDJDJDJDJDJDJ
+;
+@@@@@@@`@@@@@@@@/?GCIDBBNBBDIC???/DJDJDJDJDJDJDJDJ
+;
+PXXxp`@`@@@@@@@@/???GDBFM{w??????/DJDJDJDJDJDJDJDJ
+;
+@?@bdy|`@@@@@@@@/???gSNF?????????/DJDJDJDJDJDJDJDJ
+;
+@@@@DhPhEB?@@@@@/KEEIDA@?????????/DJDJDJDJDJDJDJDJ
+;
+@HThppp|ppPHD@@@/???GCA@?????????/DJDJDJDJDJDJDJDJ
+;
+@@?NVgP`PH@@@@@@/???GCA@ADIKKC???/DJDJDJDJDJDJDJDJ
+;
+@@@@@@@x|b`@@@@@/???GCA@NVgO?????/DJDJDJDJDJDJDJDJ
+;
+~@@@@@HhPp@@@@@~/~???WW?Q@@GE???~/NGGGGGGGGGGGGGGN
+;
+~@@@@PhH`HP@@@@~/~???WWC?@BHC???~/NGGGGGGGGGGGGGGN
+;
+~@@@@@H@x@`@@@@~/~???WXCA?DHA???~/NGGGGGGGGGGGGGGN
+;
+~@@@@P@Hp@@@@@@~/~???YOCAH?@E???~/NGGGGGGGGGGGGGGN
+;
+^@@@@@`PP``P@@@^/~?GCA@@AA@?????~/NGGGGGGGGGGGGGGN
+;
+^@@@@@``PP``@@@~/~?GCAB@@AA@????~/NGGGGGGGGGGGGGGN
+\

@@ -1,0 +1,290 @@
+; VT City tile art -- page 1 of 11, tiles 94..187.
+;
+; Edit visually:  vtfontmaker glyphs/tiles-01.vtfont   (needs a VT525 or compatible)
+; Space toggles a pixel, F10 opens the menu, then save.  Rebake all
+; pages into the game with:  make tileset && make
+;
+; This page's glyphs (the char is what vtfontmaker shows you):
+;   glyph  1  char '!'  = tile  94  road w/ traffic
+;   glyph  2  char '"'  = tile  95  road w/ traffic
+;   glyph  3  char '#'  = tile  96  road w/ traffic
+;   glyph  4  char '$'  = tile  97  road w/ traffic
+;   glyph  5  char '%'  = tile  98  road w/ traffic
+;   glyph  6  char '&'  = tile  99  road w/ traffic
+;   glyph  7  char '''  = tile 100  road w/ traffic
+;   glyph  8  char '('  = tile 101  road w/ traffic
+;   glyph  9  char ')'  = tile 102  road w/ traffic
+;   glyph 10  char '*'  = tile 103  road w/ traffic
+;   glyph 11  char '+'  = tile 104  road w/ traffic
+;   glyph 12  char ','  = tile 105  road w/ traffic
+;   glyph 13  char '-'  = tile 106  road w/ traffic
+;   glyph 14  char '.'  = tile 107  road w/ traffic
+;   glyph 15  char '/'  = tile 108  road w/ traffic
+;   glyph 16  char '0'  = tile 109  road w/ traffic
+;   glyph 17  char '1'  = tile 110  road w/ traffic
+;   glyph 18  char '2'  = tile 111  road w/ traffic
+;   glyph 19  char '3'  = tile 112  road w/ traffic
+;   glyph 20  char '4'  = tile 113  road w/ traffic
+;   glyph 21  char '5'  = tile 114  road w/ traffic
+;   glyph 22  char '6'  = tile 115  road w/ traffic
+;   glyph 23  char '7'  = tile 116  road w/ traffic
+;   glyph 24  char '8'  = tile 117  road w/ traffic
+;   glyph 25  char '9'  = tile 118  road w/ traffic
+;   glyph 26  char ':'  = tile 119  road w/ traffic
+;   glyph 27  char ';'  = tile 120  road w/ traffic
+;   glyph 28  char '<'  = tile 121  road w/ traffic
+;   glyph 29  char '='  = tile 122  road w/ traffic
+;   glyph 30  char '>'  = tile 123  road w/ traffic
+;   glyph 31  char '?'  = tile 124  road w/ traffic
+;   glyph 32  char '@'  = tile 125  road w/ traffic
+;   glyph 33  char 'A'  = tile 126  road w/ traffic
+;   glyph 34  char 'B'  = tile 127  road w/ traffic
+;   glyph 35  char 'C'  = tile 128  road w/ traffic
+;   glyph 36  char 'D'  = tile 129  road w/ traffic
+;   glyph 37  char 'E'  = tile 130  road w/ traffic
+;   glyph 38  char 'F'  = tile 131  road w/ traffic
+;   glyph 39  char 'G'  = tile 132  road w/ traffic
+;   glyph 40  char 'H'  = tile 133  road w/ traffic
+;   glyph 41  char 'I'  = tile 134  road w/ traffic
+;   glyph 42  char 'J'  = tile 135  road w/ traffic
+;   glyph 43  char 'K'  = tile 136  road w/ traffic
+;   glyph 44  char 'L'  = tile 137  road w/ traffic
+;   glyph 45  char 'M'  = tile 138  road w/ traffic
+;   glyph 46  char 'N'  = tile 139  road w/ traffic
+;   glyph 47  char 'O'  = tile 140  road w/ traffic
+;   glyph 48  char 'P'  = tile 141  road w/ traffic
+;   glyph 49  char 'Q'  = tile 142  road w/ traffic
+;   glyph 50  char 'R'  = tile 143  road w/ traffic
+;   glyph 51  char 'S'  = tile 144  road w/ traffic
+;   glyph 52  char 'T'  = tile 145  road w/ traffic
+;   glyph 53  char 'U'  = tile 146  road w/ traffic
+;   glyph 54  char 'V'  = tile 147  road w/ traffic
+;   glyph 55  char 'W'  = tile 148  road w/ traffic
+;   glyph 56  char 'X'  = tile 149  road w/ traffic
+;   glyph 57  char 'Y'  = tile 150  road w/ traffic
+;   glyph 58  char 'Z'  = tile 151  road w/ traffic
+;   glyph 59  char '['  = tile 152  road w/ traffic
+;   glyph 60  char '\'  = tile 153  road w/ traffic
+;   glyph 61  char ']'  = tile 154  road w/ traffic
+;   glyph 62  char '^'  = tile 155  road w/ traffic
+;   glyph 63  char '_'  = tile 156  road w/ traffic
+;   glyph 64  char '`'  = tile 157  road w/ traffic
+;   glyph 65  char 'a'  = tile 158  road w/ traffic
+;   glyph 66  char 'b'  = tile 159  road w/ traffic
+;   glyph 67  char 'c'  = tile 160  road w/ traffic
+;   glyph 68  char 'd'  = tile 161  road w/ traffic
+;   glyph 69  char 'e'  = tile 162  road w/ traffic
+;   glyph 70  char 'f'  = tile 163  road w/ traffic
+;   glyph 71  char 'g'  = tile 164  road w/ traffic
+;   glyph 72  char 'h'  = tile 165  road w/ traffic
+;   glyph 73  char 'i'  = tile 166  road w/ traffic
+;   glyph 74  char 'j'  = tile 167  road w/ traffic
+;   glyph 75  char 'k'  = tile 168  road w/ traffic
+;   glyph 76  char 'l'  = tile 169  road w/ traffic
+;   glyph 77  char 'm'  = tile 170  road w/ traffic
+;   glyph 78  char 'n'  = tile 171  road w/ traffic
+;   glyph 79  char 'o'  = tile 172  road w/ traffic
+;   glyph 80  char 'p'  = tile 173  road w/ traffic
+;   glyph 81  char 'q'  = tile 174  road w/ traffic
+;   glyph 82  char 'r'  = tile 175  road w/ traffic
+;   glyph 83  char 's'  = tile 176  road w/ traffic
+;   glyph 84  char 't'  = tile 177  road w/ traffic
+;   glyph 85  char 'u'  = tile 178  road w/ traffic
+;   glyph 86  char 'v'  = tile 179  road w/ traffic
+;   glyph 87  char 'w'  = tile 180  road w/ traffic
+;   glyph 88  char 'x'  = tile 181  road w/ traffic
+;   glyph 89  char 'y'  = tile 182  road w/ traffic
+;   glyph 90  char 'z'  = tile 183  road w/ traffic
+;   glyph 91  char '{'  = tile 184  road w/ traffic
+;   glyph 92  char '|'  = tile 185  road w/ traffic
+;   glyph 93  char '}'  = tile 186  road w/ traffic
+;   glyph 94  char '~'  = tile 187  road w/ traffic
+P1;1;0;16;0;2;16;0{ @
+__~~ititatn~n~__/CC~~}|}TMTmTm~CC/??NNJDJDGDIDIN??
+;
+~~~~~~~~~v~v~~~~/~~}~}~~~~~~~~~~~/NNNNNNMNMNNNNNNN
+;
+nVnVjz~~~VnVjRnV/iTgTgTy|y|gTgTiT/NNNLKMNNNNNLKMNN
+;
+~~fritiTATytyr~~/~~^NnVnTITjVjN~~/NNMNIDIDGDIDINNN
+;
+kSkSk{{{{SkSkSkS/iTgTgTy|y|gTgTiT/BBBBBBBBBBBBBBBB
+;
+??~~itiTATyty~??/??~~nVnTITjVj~??/??NNIDIDGDIDIN??
+;
+??F~yTiTiTI\}|zU/????BFM^~~msiTiT/??????????@@@BBB
+;
+???????_oOgWgSkS/???w{Un^nFatytiT/??NNIDIDIDJFJLEB
+;
+kSkSgWgoo_??????/iTy|ypbVnVjUw???/BFMLJDIDIDIDIN??
+;
+kUj\}^MDitiTyF??/iTiTitiv^NFB????/BBBB@@@?????????
+;
+kSnVi|w|yTgTiVkS/iTiTiTy|y|iTiTiT/BBBBBBBBBBBBBBBB
+;
+??~~itiTATytyVKS/??~~nVnTITjVjTaT/??NNIDIDGDIDINBB
+;
+kSkSk{{{{SkSkSkS/iTgTgTy|y|gTgTiT/BBNNIDGDIDGDINBB
+;
+kSNVitiTATyty~??/iTaTnVnTITjVj~??/BBNNIDIDGDIDIN??
+;
+kSN^}^kTgT}|}VKS/iT_\}|yVlViTy|w|/BBNNIDGDGDGDINBB
+;
+kSkSk{{{~Sk~kSkS/iTgTgTy|~|g~gTiT/BBBBBBBBNBBNBBBB
+;
+__~~ititatyty~__/CC~~nVnTMTnVn~CC/??NNIDIDGDIDIN??
+;
+~~~~~~~~~~~~~~~~/~~~~~~~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+nVnVjRnVn~~~zRnV/iTw|w|iTiTgTgTiT/NNNLKMNNNNNLKMNN
+;
+~~fr}^}TATiTir~~/~~^NiTiTIT}|}N~~/NNMNILIDGDILINNN
+;
+kSkSkSkSk{{{{SkS/iTw|w|iTiTgTgTiT/BBBBBBBBBBBBBBBB
+;
+??~~}^}TATiTi~??/??~~iTiTIT}|}~??/??NNILIDGDILIN??
+;
+??F~y|}|iTITy|zu/????BFN\ytisiTjT/??????????@@@BBB
+;
+???????_oowwwskS/???w{UjTiDbtjTiT/??NNIDIDIFNFJLEB
+;
+kSkSgWgOo_??????/i\}|yPaTi|~}w???/BFMLIDIDIDJDIN??
+;
+kUjTm^NFiTiTyF??/iTi\}|}|YLEB????/BBBB@@@?????????
+;
+kSnViTgTi|w|yVkS/iTw|w|iTiTgTgTiT/BBBBBBBBBBBBBBBB
+;
+??~~}^}TATiTiVKS/??~~iTiTIT}|}TaT/??NNILIDGDILINBB
+;
+kSkSkSkSk{{{{SkS/iTw|w|iTiTgTgTiT/BBNNIDGDIDGDINBB
+;
+kSNV}^}TATiTi~??/iTaTiTiTIT}|}~??/BBNNILIDGDILIN??
+;
+kSNVnVnTgTg\}~{S/y|w|iTiVlvy|yT_T/BBNNIDGDGDJDINBB
+;
+kSkSkSkS~{{~{SkS/iTw|w|iT~Tg~gTiT/BBBBBBBBNBBNBBBB
+;
+__~~}~}tatiti~__/CC~~mTmTMT}|}~CC/??NNILIDGDILIN??
+;
+~~~~~~~~~~~~~~~~/~~~~~~~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+~VnVjRnVnVnVjz~~/y|gTgTiTiTgTgTy|/NNNLKMNNNNNLKMNN
+;
+~~frjTjTATiTir~~/~~^NiTiTITiTiN~~/NNMNMNMDGDNNNNNN
+;
+{SkSkSkSkSkSk{{{/y|gTgTiTiTgTgTy|/BBBBBBBBBBBBBBBB
+;
+??~~jTjTATiTi~??/??~~iTiTITiTi~??/??NNMNMDGDNNNN??
+;
+??F~zTjTiTITi|z}/????BFM\ytisiTy|/??????????@@@BBB
+;
+???????_oOgWg{{{/???w{UjTiDaTiTy|/??NNMNMDIDNNNLEB
+;
+{SkSgWgOo_??????/y|yTiPaTiTjUw???/BFMLMNMLIDNNNN??
+;
+{UjTjTJDiTiTyF??/y|iTititYLEB????/BBBB@@@?????????
+;
+{SnViTgTiTgTi~{{/y|gTgTiTiTgTgTy|/BBBBBBBBBBBBBBBB
+;
+??~~jTjTATiTiVKS/??~~iTiTITiTiTaT/??NNMNMDGDNNNNBB
+;
+{SkSkSkSkSkSk{{{/y|gTgTiTiTgTgTy|/BBNNIDGDIDGDINBB
+;
+kSNVjTjTATiTi~??/iTaTiTiTITiTi~??/BBNNMNMDGDNNNN??
+;
+{SNVjTjTgTgTi~{{/y|gTiTiVlViTiTw|/BBNNMNMDGDNNNNBB
+;
+{SkSkSkS~Sk~k{{{/y|gTgTiT~Tg~gTy|/BBBBBBBBNBBNBBBB
+;
+__~~jtjtatiti~__/CC~~mTmTMTmTm~CC/??NNMNMDGDNNNN??
+;
+~~~~~~~~~~~~~~~~/~~~~~~~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+n~~~zRnVn~~~zRnV/iTw|w|iTiTw|w|iT/NNNLKMNNNNNLKMNN
+;
+~~fr}^}TATn^nr~~/~~^Ny|yTIT}|}N~~/NNMNJDJDGDIDINNN
+;
+k{{{{SkSk{{{{SkS/iTw|w|iTiTw|w|iT/BBBBBBBBBBBBBBBB
+;
+??~~}^}TATn^n~??/??~~y|yTIT}|}~??/??NNJDJDGDIDIN??
+;
+??F~}^}TiTIVn^nU/????BFM^~~msy|y|/??????????@@@BBB
+;
+???????_oogWgSkS/???w{ujVnFbTityt/??NNNFNDIDIDJNFB
+;
+k{{{wWgOo_??????/iTy|ypaVn^nUw???/BFMLJDIDIDIDIN??
+;
+k]~^mTIDiTn^~F??/iTiTi|}~]LEB????/BBBB@@@?????????
+;
+k{~~yTgTi|w|yVkS/iTw|w|iTiTw|w|iT/BBBBBBBBBBBBBBBB
+;
+??~~}^}TATn^nVKS/??~~y|yTIT}|}TaT/??NNJDJDGDIDINBB
+;
+k{{{{SkSk{{{{SkS/iTw|w|iTiTw|w|iT/BBNNIDGDIDGDINBB
+;
+kSN^}^}TATn^n~??/iTaTy|yTIT}|}~??/BBNNJDJDGDIDIN??
+;
+k{~~yTgTg|w|yVKS/iTw|y|iVlVy|y|gT/BBNNIDGDGDGDINBB
+;
+k{{{{SkS~{{~{SkS/iTw|w|iT~Tw~w|iT/BBBBBBBBNBBNBBBB
+;
+__~~}~}tatn~n~__/CC~~}|}TMT}|}~CC/??NNJDJDGDIDIN??
+;
+~~~~~~~~~~~~~~~~/~~~~~~~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+nVn~zz~VnVn~zz~V/y|w|gTiTy|w|gTiT/NNNLKMNNNNNLKMNN
+;
+~~frnVnTAT}|}r~~/~~^N}^}TITytyN~~/NNMNILIDGDJFJNNN
+;
+kSk{{{{SkSk{{{{S/y|w|gTiTy|w|gTiT/BBBBBBBBBBBBBBBB
+;
+??~~nVnTAT}|}~??/??~~}^}TITyty~??/??NNILIDGDJFJN??
+;
+??F~~v~tiTITm^~]/????BFN^ztm}}\iT/??????????@@@BBB
+;
+???????_oowwwSkS/???w{}~\iDbTitiT/??NNILIDIDIFNNFB
+;
+kSk{wwwOo_??????/y|y|iPaTm^~]w???/BFMLILIDIDIDIN??
+;
+kUjVnVJDiT}~}F??/iTy|}|ytYLEB????/BBBB@@@?????????
+;
+kSn~y|wTiTg|y~{S/y|w|gTiTy|w|gTiT/BBBBBBBBBBBBBBBB
+;
+??~~nVnTAT}|}VKS/??~~}^}TITytyTaT/??NNILIDGDJFJNBB
+;
+kSk{{{{SkSk{{{{S/y|w|gTiTy|w|gTiT/BBNNIDGDIDGDINBB
+;
+kSNVnVnTAT}|}~??/iTaT}^}TITyty~??/BBNNILIDGDJFJN??
+;
+{SNVi|w|wTgTi~{{/y|gTiTy~|~iTiTw|/BBNNIDGDGDGDINBB
+;
+kSk{{{{S~Sk~{{{S/y|w|gTiT~|w~gTiT/BBBBBBBBNBBNBBBB
+;
+__~~nvntat}|}~__/CC~~}^}TMT}t}~CC/??NNILIDGDJFJN??
+;
+~~~~~~~~~~~~~~~~/~~~~~~~~~~~~~~~~/NNNNNNNNNNNNNNNN
+;
+~VnVjz~~~VnVjz~~/y|gTgTy|y|gTgTy|/NNNLKMNNNNNLKMNN
+;
+~~frjtjTATytyr~~/~~^NnVnTITjVjN~~/NNMNMNMDGDNNNNNN
+;
+{SkSk{{{{SkSk{{{/y|gTgTy|y|gTgTy|/BBBBBBBBBBBBBBBB
+;
+??~~jtjTATyty~??/??~~nVnTITjVj~??/??NNMNMDGDNNNN??
+;
+??F~z\~|yTITi\~}/????BFM\}~n}mTy|/??????????@@@BBB
+;
+???????_oOwWg{{{/???wkUn^nFaTiTy|/??NNMNMDIDMNNNEB
+;
+{SkSgwwoo_??????/y|iTiPbVjTz}w???/BFMLMNMDIDJFJN??
+;
+{UjTjTJDitytyF??/y|iTititZNFB????/BBBB@@@?????????
+;
+{SnVi|w|yTgTi~{{/y|gTgTy|y|gTgTy|/BBBBBBBBBBBBBBBB
+;
+??~~jtjTATytyVKS/??~~nVnTITjVjTaT/??NNMNMDGDNNNNBB
+;
+{SkSk{{{{SkSk{{{/y|gTgTy|y|gTgTy|/BBNNIDGDIDGDINBB
+;
+kSNVjtjTATyty~??/iTaTnVnTITjVj~??/BBNNMNMDGDNNNN??
+\

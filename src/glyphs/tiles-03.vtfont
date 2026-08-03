@@ -1,0 +1,290 @@
+; VT City tile art -- page 3 of 11, tiles 282..375.
+;
+; Edit visually:  vtfontmaker glyphs/tiles-03.vtfont   (needs a VT525 or compatible)
+; Space toggles a pixel, F10 opens the menu, then save.  Rebake all
+; pages into the game with:  make tileset && make
+;
+; This page's glyphs (the char is what vtfontmaker shows you):
+;   glyph  1  char '!'  = tile 282  residential building
+;   glyph  2  char '"'  = tile 283  residential building
+;   glyph  3  char '#'  = tile 284  residential building
+;   glyph  4  char '$'  = tile 285  residential building
+;   glyph  5  char '%'  = tile 286  residential building
+;   glyph  6  char '&'  = tile 287  residential building
+;   glyph  7  char '''  = tile 288  residential building
+;   glyph  8  char '('  = tile 289  residential building
+;   glyph  9  char ')'  = tile 290  residential building
+;   glyph 10  char '*'  = tile 291  residential building
+;   glyph 11  char '+'  = tile 292  residential building
+;   glyph 12  char ','  = tile 293  residential building
+;   glyph 13  char '-'  = tile 294  residential building
+;   glyph 14  char '.'  = tile 295  residential building
+;   glyph 15  char '/'  = tile 296  residential building
+;   glyph 16  char '0'  = tile 297  residential building
+;   glyph 17  char '1'  = tile 298  residential building
+;   glyph 18  char '2'  = tile 299  residential building
+;   glyph 19  char '3'  = tile 300  residential building
+;   glyph 20  char '4'  = tile 301  residential building
+;   glyph 21  char '5'  = tile 302  residential building
+;   glyph 22  char '6'  = tile 303  residential building
+;   glyph 23  char '7'  = tile 304  residential building
+;   glyph 24  char '8'  = tile 305  residential building
+;   glyph 25  char '9'  = tile 306  residential building
+;   glyph 26  char ':'  = tile 307  residential building
+;   glyph 27  char ';'  = tile 308  residential building
+;   glyph 28  char '<'  = tile 309  residential building
+;   glyph 29  char '='  = tile 310  residential building
+;   glyph 30  char '>'  = tile 311  residential building
+;   glyph 31  char '?'  = tile 312  residential building
+;   glyph 32  char '@'  = tile 313  residential building
+;   glyph 33  char 'A'  = tile 314  residential building
+;   glyph 34  char 'B'  = tile 315  residential building
+;   glyph 35  char 'C'  = tile 316  residential building
+;   glyph 36  char 'D'  = tile 317  residential building
+;   glyph 37  char 'E'  = tile 318  residential building
+;   glyph 38  char 'F'  = tile 319  residential building
+;   glyph 39  char 'G'  = tile 320  residential building
+;   glyph 40  char 'H'  = tile 321  residential building
+;   glyph 41  char 'I'  = tile 322  residential building
+;   glyph 42  char 'J'  = tile 323  residential building
+;   glyph 43  char 'K'  = tile 324  residential building
+;   glyph 44  char 'L'  = tile 325  residential building
+;   glyph 45  char 'M'  = tile 326  residential building
+;   glyph 46  char 'N'  = tile 327  residential building
+;   glyph 47  char 'O'  = tile 328  residential building
+;   glyph 48  char 'P'  = tile 329  residential building
+;   glyph 49  char 'Q'  = tile 330  residential building
+;   glyph 50  char 'R'  = tile 331  residential building
+;   glyph 51  char 'S'  = tile 332  residential building
+;   glyph 52  char 'T'  = tile 333  residential building
+;   glyph 53  char 'U'  = tile 334  residential building
+;   glyph 54  char 'V'  = tile 335  residential building
+;   glyph 55  char 'W'  = tile 336  residential building
+;   glyph 56  char 'X'  = tile 337  residential building
+;   glyph 57  char 'Y'  = tile 338  residential building
+;   glyph 58  char 'Z'  = tile 339  residential building
+;   glyph 59  char '['  = tile 340  residential building
+;   glyph 60  char '\'  = tile 341  residential building
+;   glyph 61  char ']'  = tile 342  residential building
+;   glyph 62  char '^'  = tile 343  residential building
+;   glyph 63  char '_'  = tile 344  residential building
+;   glyph 64  char '`'  = tile 345  residential building
+;   glyph 65  char 'a'  = tile 346  residential building
+;   glyph 66  char 'b'  = tile 347  residential building
+;   glyph 67  char 'c'  = tile 348  residential building
+;   glyph 68  char 'd'  = tile 349  residential building
+;   glyph 69  char 'e'  = tile 350  residential building
+;   glyph 70  char 'f'  = tile 351  residential building
+;   glyph 71  char 'g'  = tile 352  residential building
+;   glyph 72  char 'h'  = tile 353  residential building
+;   glyph 73  char 'i'  = tile 354  residential building
+;   glyph 74  char 'j'  = tile 355  residential building
+;   glyph 75  char 'k'  = tile 356  residential building
+;   glyph 76  char 'l'  = tile 357  residential building
+;   glyph 77  char 'm'  = tile 358  residential building
+;   glyph 78  char 'n'  = tile 359  residential building
+;   glyph 79  char 'o'  = tile 360  residential building
+;   glyph 80  char 'p'  = tile 361  residential building
+;   glyph 81  char 'q'  = tile 362  residential building
+;   glyph 82  char 'r'  = tile 363  residential building
+;   glyph 83  char 's'  = tile 364  residential building
+;   glyph 84  char 't'  = tile 365  residential building
+;   glyph 85  char 'u'  = tile 366  residential building
+;   glyph 86  char 'v'  = tile 367  residential building
+;   glyph 87  char 'w'  = tile 368  residential building
+;   glyph 88  char 'x'  = tile 369  residential building
+;   glyph 89  char 'y'  = tile 370  residential building
+;   glyph 90  char 'z'  = tile 371  residential building
+;   glyph 91  char '{'  = tile 372  residential building
+;   glyph 92  char '|'  = tile 373  residential building
+;   glyph 93  char '}'  = tile 374  residential building
+;   glyph 94  char '~'  = tile 375  residential building
+P1;1;0;16;0;2;16;0{ @
+~?i~~i~@@@@@P@@@/~?i~~y~?C?A?C???/N?INNININBBBBBBB
+;
+~?g?|{cc|W??T?~n/~?i?VF`BUC_?to~}/BBBBBBBBBBBBBBBB
+;
+|~??GDGO??C~T?i~/~FEEEEeeeeE~~?i~/NN????A@???NN?AN
+;
+~_g~~i~m~???S??G/~@j~~z^mVi]iuiUi/NGIHHHJHHHNHLHJH
+;
+????????why?C???/]IUiui]iui]iUiUi/LHJHLHHHLHJHLHJH
+;
+~~????_W???~~?i~/v~[kSksk[ksNV?i~/LHHNNHJHLGIGKGIN
+;
+~Dn@T`zxl~FFFFFF/~@i}^~mz~~??JEAF/N?INNNJNLNGIGGIG
+;
+FF~~TPZPth|~FFFF/??~~aqo_~nNnGGgH/IGNNAIAMAIAEIIIM
+;
+FFFFFFFFFFFF~~@~/GhgxAB@P_???~~?~/MNNFEEEEEEEEFFMN
+;
+~Ki~zn~@O?_wg{}E/~?i~~v~{z~m~z~~?/N@INNJNJMNJNMNN?
+;
+EFEFEmeeemEEFF~~/??_??~~K[vb???~~/???A???C?G????NN
+;
+?iB???????O_??~~/_i_?C????A@?@?~~/?????GDAC??KMINN
+;
+~Fi~~mz~m~z^]fVI/~?i~~Z^eVHTatGTa/NGIHLHJHLHJHNHJN
+;
+UaUIUaUaUIVbuifb/tGTGTaTGTiTatiTW/NHJHLHJHLHJNLHJH
+;
+kg_________`_`~~/TiVatiTGtmtITA~?/LHJNLHJHLKMGNGN?
+;
+~@D@P`tppptppptp/~?P}Ti~?????????/N?CNDIN?????????
+;
+pptpppt@P@dpxX\X/?????~~?C~iT~___/GGGGGNN?@FEDCCKI
+;
+XX\XXX\XXX|xP@D~/__????????~~C?P~/DN????????NN@?CN
+;
+~?C~Ti~????????~/~?P~Ti~????????~/N?CNDIN????????N
+;
+~EDER@C?P?sOPO~i/~?~~XxnE??~?~@~i/N?D@?GLHGGN?NGLH
+;
+T~????????~~P?C~/TNWGWGWGWg^NC?P~/HHLHHHLHHGKG@?CN
+;
+~?C~Ti~????????~/~?P~tY^GWGWGWGw^/NGKHHHLHHHLHHHKG
+;
+~IIIZz?@AC??CA@C/N?P?C~__ogc???_c/HGKGHGKGHGNGGGNG
+;
+A@CA@CA@CA@bbaa~/gocgocgocgo~C?P~/HGKGHGKGHGKGHGKN
+;
+~@D@T`tppptppptp/~?P}\i~????????C/N?CNLIN????K???N
+;
+pptprptpppt@X@d`/_________~~?C?~i/NEEEECECA@C?@?NJ
+;
+PxLHXHLHXHLxP@D~/T~??C???C??~C?P~/DN??@???@??N@?CN
+;
+~?C~Ti~????????~/~?P~tj~????BA??~/N?CNDIN????????N
+;
+~??{|cc{X?CG@?~y/~?OFF@REC?P?cOnU/NKKKLKKKLKKKNLML
+;
+T~??P???P??~O?G~/~FEEEEEEEEE~}?P~/N??????????NNA?N
+;
+~?C~\i~??????_??/~?P~tZNGgGWgGWGG/NGKHHHHHHHJHHHJH
+;
+???O???????????~/GgWGGggWGGWgGgWN/HHHHHHLHHHHHLLHH
+;
+~??????Q???~~??~/fCkCkCkCKcSNFO@~/JHHHHHLHHGKGGGKN
+;
+~@@@V@@`ppPpXpPp/~?G?{UzT~????COC/N?B?NFINFJFJFJFN
+;
+PpPpPpB@p@@@P@``/????T~POTPH{iT~?/NNFB@?DH@N?NIDN?
+;
+pd``ppPpPpTdP@D~/@?~~~?????T~C?P~/??FFEFFFFNN@@?CN
+;
+~???~ti~TityTyT~/~?G?~tYnvi~?????/N???NIFILIN???C?
+;
+Pos?poSOpbC~it^o/?i~?^^EMZP?BFAQA/?A@B@B@JHBHB@B@J
+;
+oOOOOOOOOy^?P?C~/Eqzz]N^I\GXg{?P~/NLNN???????IN?CN
+;
+~?A?~ivi\i^OoOPo/~??A^YTQXOQWOqWW/NGGGHGGKGGGGHGGI
+;
+OOOOOSOToSOoOOOy/OYXQWPQWOQOGCy`_/GGGGGGKGHGGGHGGG
+;
+^u~~oooooooy^?C~/k`l`k`K@L?@}C?P~/HGGGHNGGGGGNHGKN
+;
+}AEAAAEAaQiSi~BZ/~?PogSiTi\iTi~??/N?CNIFIDIDIDIN?K
+;
+ZBBBBBBBBBBB~~CC/??A???{}QIeQJjGg/KCCKG?NNEDCEDCKM
+;
+CCCCCCCCCCCC{???/Whgw?@o?@???~???/MNNNKKKKKKLKNKK?
+;
+~?C~itiTiViTi~?^/~?P~iTiTj|ilqjei/N?CNIFIDIN??????
+;
+^EMZP?~~??C?xkVj/qieiQIVBC?P?~iTi/?A@BBBBBBBBBBBBB
+;
+S~????_OO_???~~?/T~???BFEA@???~~?/B@????????A??NN?
+;
+~?C~itiTi~???GG?/~?P~iTYDU`t@T@T`/NGGHHHHHHHHHHHHH
+;
+??????@?W??????G/T@T@T@T@T@T@T@T@/HHHHHHHHHHHHHHHH
+;
+???OGC???????~~?/T`t@T@T@T`THDB|?/HHHHHHHHHGGGHGN?
+;
+~@@@@`pppppppppp/~??}TG~????????~/N??NDMFEEEEEEEEN
+;
+p@@@PhThPh@@@@@`/~wGI|yLy|IGGw_~a/BMGG@@?@@???MANH
+;
+PxXXXXXXXXxx@@@~/T~????????~~???~/DN?KKCCKG?NN???N
+;
+~??~T~?????????~/~??~T~?????????~/N??FFDDFDDFDDDB@
+;
+_~LL?????BBBng~W/AAAaQa]????}B?~a/??DIDIDA???N??@@
+;
+T~?^^EMZP?~~???~/TNgGgGgGGg^N???~/@@@@@@@@@??????N
+;
+~??_O_O?????????/~?WMTITICA?_OOOQ/NGGGGGGGGIHHHHJH
+;
+?EBA@_~????~???A/sySiTiTgCA?~????/GGHGHINGGGGNGGGG
+;
+???????_P_?????~/???ITiTiTiTAD??~/GGGGGGHIHIHGGGGN
+;
+~@@hTHThp```p```/~?@AD}Vb~@@@@@@~/N???@NDGN??@B??N
+;
+pppppppppppppppp/~_____g_____aaa_/NGKGLGHGKGKGLGCI
+;
+ppppppppppppp@@~/__????G????~~??~/DN?????????NN??N
+;
+~???P~TG~??????~/~???C~Ta~??????~/N???@NDGN??AE??N
+;
+~????{{cc{W??~TG/~____ff@BEC??^\U/NIIIIMGNGGGGGGG?
+;
+T~?????C???~~??~/RPTPTpTPtPHDF??~/?MAIAB??BAIANGGN
+;
+~???P~TG~??????P/~???C^\UVQYQUQYQ/NGGGHGGGHGGGHGGG
+;
+@@@@@@@@@@@@P~~Q/UQYQUQYQUQYQMFBO/HGGGHGGGHGGGHGGH
+;
+Qr?cHQ??QHc?wGG~/k~__`a_?A@__~??~/IHGGHLNGGGNGGGGN
+;
+~@@@P@@`ppPpPpPp/~???{ITa~???????/N???NBDKFJFJFJFN
+;
+PpPpPp@@`@@H@@``/????T~OOOOO{IT~?/NNFBH?@@@H@NI@N?
+;
+p```ppPpPpP`P@@~/@?~l~?????T~C??~/??FFDDDDDLN@???N
+;
+~???~aT~TityTyT~/~???~ITbTG~?????/N???NADGDAN?????
+;
+Ooo?poQOo_?~at^o/?i~?^^EMZP?BBAAA/?A@B@B@B@B@B@B@J
+;
+oOOOOOOOOy^?P??~/AqzzYN^I\GWg{??~/NLEN???????IN??N
+;
+~???~qTITa^OOOOO/~???^WTQPSOTW\OT/NGGGHGGGHGGGHGGG
+;
+OOOOOOOOOOOOOOOy/OWXPSOTOTO\GDy`_/HGGGHGGGHGGGHGGG
+;
+^ul~oooooooy^??~/k`l`k`K@L?@}C??~/HGGGHNGGGGGNHGGN
+;
+}AAAAaQISa~BBbRr/~??}XgTaTG~??@BA/N??NCADGDABAABAB
+;
+bB~~QQQQaqY}EEEE/@?~~????~mE~????/AIFB????NEJFCCCC
+;
+EEUUEEEEEEEEEE}}/?OGC?????GCA??~~/CCCCCCCCCCCCCCNN
+;
+~??~Ka~@@`@@@`Px/~??~PG~_OGSaTGC~/N??NCADGDADIDA@N
+;
+^YYYYYYYZXWWWWWW/???????~~XxnE???/???????@@??@@???
+;
+[]yyAAAAAAAA}@?~/??~~OOOOOOOO^Oo~/??NN????????A?NN
+;
+~??~EaTGTitWLEBP/~??~rWLEBDO`s@S@/NGGHHHHHHHHHHHHH
+;
+DPDPDPDPT@TPDPdP/ODO@OAI_i?A?cPHT/HHHHHHHHHHHHHHHH
+;
+HDJBM?N???????~~/bTHTbTHTbtHLBB?~/HHHHHHHHGGGGHGGN
+;
+~@@@@@`pxXHXHXHX/~OgO??~?~_______/N@IDI?JJIIIIIIAA
+;
+hx`PxXXXXXXXXXXX/i~~I~__h________/HGJJIIIJIIIIJAAA
+;
+XXXXXXXXxx@@`@@~/____h___~~?@AD?~/BANAMIJIHG?????N
+;
+~OOPOO^???CaPzII/~?????????PGC~??/N@@@@@N???CA@JII
+;
+z?wkUi^iUkw?~?__/~?~iTiTiTi~?~?~~/JGGHJIJIJHGGN???
+;
+__n@AC???^OOOOO~/K[vb?P?????????~/??M?AC???N@@@@@N
+;
+~?OgO?BaqQq]o^oO/~?@A@??l~???????/NGGGGGGJJJJHJJJJ
+\

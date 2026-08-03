@@ -1,0 +1,974 @@
+VT City tile index -- which page/glyph draws each tile.
+Open the page in vtfontmaker, edit the listed glyph, then run `make tileset && make`.
+
+tile   page  glyph  char   name
+----   ----  -----  ----   ----
+   0   tiles-00   1   '!'   bare land / dirt
+   1   tiles-00   2   '"'   (unused / filler)
+   2   tiles-00   3   '#'   river / channel
+   3   tiles-00   4   '$'   river / channel
+   4   tiles-00   5   '%'   river / channel
+   5   tiles-00   6   '&'   river edge
+   6   tiles-00   7   '''   river edge
+   7   tiles-00   8   '('   river edge
+   8   tiles-00   9   ')'   river edge
+   9   tiles-00  10   '*'   river edge
+  10   tiles-00  11   '+'   river edge
+  11   tiles-00  12   ','   river edge
+  12   tiles-00  13   '-'   river edge
+  13   tiles-00  14   '.'   river edge
+  14   tiles-00  15   '/'   river edge
+  15   tiles-00  16   '0'   river edge
+  16   tiles-00  17   '1'   river edge
+  17   tiles-00  18   '2'   river edge
+  18   tiles-00  19   '3'   river edge
+  19   tiles-00  20   '4'   river edge
+  20   tiles-00  21   '5'   river edge
+  21   tiles-00  22   '6'   trees
+  22   tiles-00  23   '7'   trees
+  23   tiles-00  24   '8'   trees
+  24   tiles-00  25   '9'   trees
+  25   tiles-00  26   ':'   trees
+  26   tiles-00  27   ';'   trees
+  27   tiles-00  28   '<'   trees
+  28   tiles-00  29   '='   trees
+  29   tiles-00  30   '>'   trees
+  30   tiles-00  31   '?'   trees
+  31   tiles-00  32   '@'   trees
+  32   tiles-00  33   'A'   trees
+  33   tiles-00  34   'B'   trees
+  34   tiles-00  35   'C'   trees
+  35   tiles-00  36   'D'   trees
+  36   tiles-00  37   'E'   trees
+  37   tiles-00  38   'F'   woods (forest)
+  38   tiles-00  39   'G'   woods (forest)
+  39   tiles-00  40   'H'   woods (forest)
+  40   tiles-00  41   'I'   woods (forest)
+  41   tiles-00  42   'J'   woods (forest)
+  42   tiles-00  43   'K'   woods (forest)
+  43   tiles-00  44   'L'   woods (forest)
+  44   tiles-00  45   'M'   rubble
+  45   tiles-00  46   'N'   rubble
+  46   tiles-00  47   'O'   rubble
+  47   tiles-00  48   'P'   rubble
+  48   tiles-00  49   'Q'   flood water
+  49   tiles-00  50   'R'   flood water
+  50   tiles-00  51   'S'   flood water
+  51   tiles-00  52   'T'   flood water
+  52   tiles-00  53   'U'   radioactive
+  53   tiles-00  54   'V'   (unused / filler)
+  54   tiles-00  55   'W'   (unused / filler)
+  55   tiles-00  56   'X'   (unused / filler)
+  56   tiles-00  57   'Y'   fire
+  57   tiles-00  58   'Z'   fire
+  58   tiles-00  59   '['   fire
+  59   tiles-00  60   '\'   fire
+  60   tiles-00  61   ']'   fire
+  61   tiles-00  62   '^'   fire
+  62   tiles-00  63   '_'   fire
+  63   tiles-00  64   '`'   fire
+  64   tiles-00  65   'a'   road bridge (horizontal)
+  65   tiles-00  66   'b'   road bridge (vertical)
+  66   tiles-00  67   'c'   road
+  67   tiles-00  68   'd'   road
+  68   tiles-00  69   'e'   road
+  69   tiles-00  70   'f'   road
+  70   tiles-00  71   'g'   road
+  71   tiles-00  72   'h'   road
+  72   tiles-00  73   'i'   road
+  73   tiles-00  74   'j'   road
+  74   tiles-00  75   'k'   road
+  75   tiles-00  76   'l'   road
+  76   tiles-00  77   'm'   road
+  77   tiles-00  78   'n'   road over power
+  78   tiles-00  79   'o'   road over power
+  79   tiles-00  80   'p'   road w/ traffic
+  80   tiles-00  81   'q'   road w/ traffic
+  81   tiles-00  82   'r'   road w/ traffic
+  82   tiles-00  83   's'   road w/ traffic
+  83   tiles-00  84   't'   road w/ traffic
+  84   tiles-00  85   'u'   road w/ traffic
+  85   tiles-00  86   'v'   road w/ traffic
+  86   tiles-00  87   'w'   road w/ traffic
+  87   tiles-00  88   'x'   road w/ traffic
+  88   tiles-00  89   'y'   road w/ traffic
+  89   tiles-00  90   'z'   road w/ traffic
+  90   tiles-00  91   '{'   road w/ traffic
+  91   tiles-00  92   '|'   road w/ traffic
+  92   tiles-00  93   '}'   road w/ traffic
+  93   tiles-00  94   '~'   road w/ traffic
+  94   tiles-01   1   '!'   road w/ traffic
+  95   tiles-01   2   '"'   road w/ traffic
+  96   tiles-01   3   '#'   road w/ traffic
+  97   tiles-01   4   '$'   road w/ traffic
+  98   tiles-01   5   '%'   road w/ traffic
+  99   tiles-01   6   '&'   road w/ traffic
+ 100   tiles-01   7   '''   road w/ traffic
+ 101   tiles-01   8   '('   road w/ traffic
+ 102   tiles-01   9   ')'   road w/ traffic
+ 103   tiles-01  10   '*'   road w/ traffic
+ 104   tiles-01  11   '+'   road w/ traffic
+ 105   tiles-01  12   ','   road w/ traffic
+ 106   tiles-01  13   '-'   road w/ traffic
+ 107   tiles-01  14   '.'   road w/ traffic
+ 108   tiles-01  15   '/'   road w/ traffic
+ 109   tiles-01  16   '0'   road w/ traffic
+ 110   tiles-01  17   '1'   road w/ traffic
+ 111   tiles-01  18   '2'   road w/ traffic
+ 112   tiles-01  19   '3'   road w/ traffic
+ 113   tiles-01  20   '4'   road w/ traffic
+ 114   tiles-01  21   '5'   road w/ traffic
+ 115   tiles-01  22   '6'   road w/ traffic
+ 116   tiles-01  23   '7'   road w/ traffic
+ 117   tiles-01  24   '8'   road w/ traffic
+ 118   tiles-01  25   '9'   road w/ traffic
+ 119   tiles-01  26   ':'   road w/ traffic
+ 120   tiles-01  27   ';'   road w/ traffic
+ 121   tiles-01  28   '<'   road w/ traffic
+ 122   tiles-01  29   '='   road w/ traffic
+ 123   tiles-01  30   '>'   road w/ traffic
+ 124   tiles-01  31   '?'   road w/ traffic
+ 125   tiles-01  32   '@'   road w/ traffic
+ 126   tiles-01  33   'A'   road w/ traffic
+ 127   tiles-01  34   'B'   road w/ traffic
+ 128   tiles-01  35   'C'   road w/ traffic
+ 129   tiles-01  36   'D'   road w/ traffic
+ 130   tiles-01  37   'E'   road w/ traffic
+ 131   tiles-01  38   'F'   road w/ traffic
+ 132   tiles-01  39   'G'   road w/ traffic
+ 133   tiles-01  40   'H'   road w/ traffic
+ 134   tiles-01  41   'I'   road w/ traffic
+ 135   tiles-01  42   'J'   road w/ traffic
+ 136   tiles-01  43   'K'   road w/ traffic
+ 137   tiles-01  44   'L'   road w/ traffic
+ 138   tiles-01  45   'M'   road w/ traffic
+ 139   tiles-01  46   'N'   road w/ traffic
+ 140   tiles-01  47   'O'   road w/ traffic
+ 141   tiles-01  48   'P'   road w/ traffic
+ 142   tiles-01  49   'Q'   road w/ traffic
+ 143   tiles-01  50   'R'   road w/ traffic
+ 144   tiles-01  51   'S'   road w/ traffic
+ 145   tiles-01  52   'T'   road w/ traffic
+ 146   tiles-01  53   'U'   road w/ traffic
+ 147   tiles-01  54   'V'   road w/ traffic
+ 148   tiles-01  55   'W'   road w/ traffic
+ 149   tiles-01  56   'X'   road w/ traffic
+ 150   tiles-01  57   'Y'   road w/ traffic
+ 151   tiles-01  58   'Z'   road w/ traffic
+ 152   tiles-01  59   '['   road w/ traffic
+ 153   tiles-01  60   '\'   road w/ traffic
+ 154   tiles-01  61   ']'   road w/ traffic
+ 155   tiles-01  62   '^'   road w/ traffic
+ 156   tiles-01  63   '_'   road w/ traffic
+ 157   tiles-01  64   '`'   road w/ traffic
+ 158   tiles-01  65   'a'   road w/ traffic
+ 159   tiles-01  66   'b'   road w/ traffic
+ 160   tiles-01  67   'c'   road w/ traffic
+ 161   tiles-01  68   'd'   road w/ traffic
+ 162   tiles-01  69   'e'   road w/ traffic
+ 163   tiles-01  70   'f'   road w/ traffic
+ 164   tiles-01  71   'g'   road w/ traffic
+ 165   tiles-01  72   'h'   road w/ traffic
+ 166   tiles-01  73   'i'   road w/ traffic
+ 167   tiles-01  74   'j'   road w/ traffic
+ 168   tiles-01  75   'k'   road w/ traffic
+ 169   tiles-01  76   'l'   road w/ traffic
+ 170   tiles-01  77   'm'   road w/ traffic
+ 171   tiles-01  78   'n'   road w/ traffic
+ 172   tiles-01  79   'o'   road w/ traffic
+ 173   tiles-01  80   'p'   road w/ traffic
+ 174   tiles-01  81   'q'   road w/ traffic
+ 175   tiles-01  82   'r'   road w/ traffic
+ 176   tiles-01  83   's'   road w/ traffic
+ 177   tiles-01  84   't'   road w/ traffic
+ 178   tiles-01  85   'u'   road w/ traffic
+ 179   tiles-01  86   'v'   road w/ traffic
+ 180   tiles-01  87   'w'   road w/ traffic
+ 181   tiles-01  88   'x'   road w/ traffic
+ 182   tiles-01  89   'y'   road w/ traffic
+ 183   tiles-01  90   'z'   road w/ traffic
+ 184   tiles-01  91   '{'   road w/ traffic
+ 185   tiles-01  92   '|'   road w/ traffic
+ 186   tiles-01  93   '}'   road w/ traffic
+ 187   tiles-01  94   '~'   road w/ traffic
+ 188   tiles-02   1   '!'   road w/ traffic
+ 189   tiles-02   2   '"'   road w/ traffic
+ 190   tiles-02   3   '#'   road w/ traffic
+ 191   tiles-02   4   '$'   road w/ traffic
+ 192   tiles-02   5   '%'   road w/ traffic
+ 193   tiles-02   6   '&'   road w/ traffic
+ 194   tiles-02   7   '''   road w/ traffic
+ 195   tiles-02   8   '('   road w/ traffic
+ 196   tiles-02   9   ')'   road w/ traffic
+ 197   tiles-02  10   '*'   road w/ traffic
+ 198   tiles-02  11   '+'   road w/ traffic
+ 199   tiles-02  12   ','   road w/ traffic
+ 200   tiles-02  13   '-'   road w/ traffic
+ 201   tiles-02  14   '.'   road w/ traffic
+ 202   tiles-02  15   '/'   road w/ traffic
+ 203   tiles-02  16   '0'   road w/ traffic
+ 204   tiles-02  17   '1'   road w/ traffic
+ 205   tiles-02  18   '2'   road w/ traffic
+ 206   tiles-02  19   '3'   road w/ traffic
+ 207   tiles-02  20   '4'   (unused / filler)
+ 208   tiles-02  21   '5'   power line
+ 209   tiles-02  22   '6'   power line
+ 210   tiles-02  23   '7'   power line
+ 211   tiles-02  24   '8'   power line
+ 212   tiles-02  25   '9'   power line
+ 213   tiles-02  26   ':'   power line
+ 214   tiles-02  27   ';'   power line
+ 215   tiles-02  28   '<'   power line
+ 216   tiles-02  29   '='   power line
+ 217   tiles-02  30   '>'   power line
+ 218   tiles-02  31   '?'   power line
+ 219   tiles-02  32   '@'   power line
+ 220   tiles-02  33   'A'   power line
+ 221   tiles-02  34   'B'   rail over power
+ 222   tiles-02  35   'C'   rail over power
+ 223   tiles-02  36   'D'   (unused / filler)
+ 224   tiles-02  37   'E'   rail
+ 225   tiles-02  38   'F'   rail
+ 226   tiles-02  39   'G'   rail
+ 227   tiles-02  40   'H'   rail
+ 228   tiles-02  41   'I'   rail
+ 229   tiles-02  42   'J'   rail
+ 230   tiles-02  43   'K'   rail
+ 231   tiles-02  44   'L'   rail
+ 232   tiles-02  45   'M'   rail
+ 233   tiles-02  46   'N'   rail
+ 234   tiles-02  47   'O'   rail
+ 235   tiles-02  48   'P'   rail
+ 236   tiles-02  49   'Q'   rail
+ 237   tiles-02  50   'R'   rail-road crossing
+ 238   tiles-02  51   'S'   rail-road crossing
+ 239   tiles-02  52   'T'   (unused / filler)
+ 240   tiles-02  53   'U'   residential building
+ 241   tiles-02  54   'V'   residential building
+ 242   tiles-02  55   'W'   residential building
+ 243   tiles-02  56   'X'   residential building
+ 244   tiles-02  57   'Y'   residential zone (empty)
+ 245   tiles-02  58   'Z'   residential building
+ 246   tiles-02  59   '['   residential building
+ 247   tiles-02  60   '\'   residential building
+ 248   tiles-02  61   ']'   residential building
+ 249   tiles-02  62   '^'   house
+ 250   tiles-02  63   '_'   house
+ 251   tiles-02  64   '`'   house
+ 252   tiles-02  65   'a'   house
+ 253   tiles-02  66   'b'   house
+ 254   tiles-02  67   'c'   house
+ 255   tiles-02  68   'd'   house
+ 256   tiles-02  69   'e'   house
+ 257   tiles-02  70   'f'   house
+ 258   tiles-02  71   'g'   house
+ 259   tiles-02  72   'h'   house
+ 260   tiles-02  73   'i'   house
+ 261   tiles-02  74   'j'   residential building
+ 262   tiles-02  75   'k'   residential building
+ 263   tiles-02  76   'l'   residential building
+ 264   tiles-02  77   'm'   residential building
+ 265   tiles-02  78   'n'   residential building
+ 266   tiles-02  79   'o'   residential building
+ 267   tiles-02  80   'p'   residential building
+ 268   tiles-02  81   'q'   residential building
+ 269   tiles-02  82   'r'   residential building
+ 270   tiles-02  83   's'   residential building
+ 271   tiles-02  84   't'   residential building
+ 272   tiles-02  85   'u'   residential building
+ 273   tiles-02  86   'v'   residential building
+ 274   tiles-02  87   'w'   residential building
+ 275   tiles-02  88   'x'   residential building
+ 276   tiles-02  89   'y'   residential building
+ 277   tiles-02  90   'z'   residential building
+ 278   tiles-02  91   '{'   residential building
+ 279   tiles-02  92   '|'   residential building
+ 280   tiles-02  93   '}'   residential building
+ 281   tiles-02  94   '~'   residential building
+ 282   tiles-03   1   '!'   residential building
+ 283   tiles-03   2   '"'   residential building
+ 284   tiles-03   3   '#'   residential building
+ 285   tiles-03   4   '$'   residential building
+ 286   tiles-03   5   '%'   residential building
+ 287   tiles-03   6   '&'   residential building
+ 288   tiles-03   7   '''   residential building
+ 289   tiles-03   8   '('   residential building
+ 290   tiles-03   9   ')'   residential building
+ 291   tiles-03  10   '*'   residential building
+ 292   tiles-03  11   '+'   residential building
+ 293   tiles-03  12   ','   residential building
+ 294   tiles-03  13   '-'   residential building
+ 295   tiles-03  14   '.'   residential building
+ 296   tiles-03  15   '/'   residential building
+ 297   tiles-03  16   '0'   residential building
+ 298   tiles-03  17   '1'   residential building
+ 299   tiles-03  18   '2'   residential building
+ 300   tiles-03  19   '3'   residential building
+ 301   tiles-03  20   '4'   residential building
+ 302   tiles-03  21   '5'   residential building
+ 303   tiles-03  22   '6'   residential building
+ 304   tiles-03  23   '7'   residential building
+ 305   tiles-03  24   '8'   residential building
+ 306   tiles-03  25   '9'   residential building
+ 307   tiles-03  26   ':'   residential building
+ 308   tiles-03  27   ';'   residential building
+ 309   tiles-03  28   '<'   residential building
+ 310   tiles-03  29   '='   residential building
+ 311   tiles-03  30   '>'   residential building
+ 312   tiles-03  31   '?'   residential building
+ 313   tiles-03  32   '@'   residential building
+ 314   tiles-03  33   'A'   residential building
+ 315   tiles-03  34   'B'   residential building
+ 316   tiles-03  35   'C'   residential building
+ 317   tiles-03  36   'D'   residential building
+ 318   tiles-03  37   'E'   residential building
+ 319   tiles-03  38   'F'   residential building
+ 320   tiles-03  39   'G'   residential building
+ 321   tiles-03  40   'H'   residential building
+ 322   tiles-03  41   'I'   residential building
+ 323   tiles-03  42   'J'   residential building
+ 324   tiles-03  43   'K'   residential building
+ 325   tiles-03  44   'L'   residential building
+ 326   tiles-03  45   'M'   residential building
+ 327   tiles-03  46   'N'   residential building
+ 328   tiles-03  47   'O'   residential building
+ 329   tiles-03  48   'P'   residential building
+ 330   tiles-03  49   'Q'   residential building
+ 331   tiles-03  50   'R'   residential building
+ 332   tiles-03  51   'S'   residential building
+ 333   tiles-03  52   'T'   residential building
+ 334   tiles-03  53   'U'   residential building
+ 335   tiles-03  54   'V'   residential building
+ 336   tiles-03  55   'W'   residential building
+ 337   tiles-03  56   'X'   residential building
+ 338   tiles-03  57   'Y'   residential building
+ 339   tiles-03  58   'Z'   residential building
+ 340   tiles-03  59   '['   residential building
+ 341   tiles-03  60   '\'   residential building
+ 342   tiles-03  61   ']'   residential building
+ 343   tiles-03  62   '^'   residential building
+ 344   tiles-03  63   '_'   residential building
+ 345   tiles-03  64   '`'   residential building
+ 346   tiles-03  65   'a'   residential building
+ 347   tiles-03  66   'b'   residential building
+ 348   tiles-03  67   'c'   residential building
+ 349   tiles-03  68   'd'   residential building
+ 350   tiles-03  69   'e'   residential building
+ 351   tiles-03  70   'f'   residential building
+ 352   tiles-03  71   'g'   residential building
+ 353   tiles-03  72   'h'   residential building
+ 354   tiles-03  73   'i'   residential building
+ 355   tiles-03  74   'j'   residential building
+ 356   tiles-03  75   'k'   residential building
+ 357   tiles-03  76   'l'   residential building
+ 358   tiles-03  77   'm'   residential building
+ 359   tiles-03  78   'n'   residential building
+ 360   tiles-03  79   'o'   residential building
+ 361   tiles-03  80   'p'   residential building
+ 362   tiles-03  81   'q'   residential building
+ 363   tiles-03  82   'r'   residential building
+ 364   tiles-03  83   's'   residential building
+ 365   tiles-03  84   't'   residential building
+ 366   tiles-03  85   'u'   residential building
+ 367   tiles-03  86   'v'   residential building
+ 368   tiles-03  87   'w'   residential building
+ 369   tiles-03  88   'x'   residential building
+ 370   tiles-03  89   'y'   residential building
+ 371   tiles-03  90   'z'   residential building
+ 372   tiles-03  91   '{'   residential building
+ 373   tiles-03  92   '|'   residential building
+ 374   tiles-03  93   '}'   residential building
+ 375   tiles-03  94   '~'   residential building
+ 376   tiles-04   1   '!'   residential building
+ 377   tiles-04   2   '"'   residential building
+ 378   tiles-04   3   '#'   residential building
+ 379   tiles-04   4   '$'   residential building
+ 380   tiles-04   5   '%'   residential building
+ 381   tiles-04   6   '&'   residential building
+ 382   tiles-04   7   '''   residential building
+ 383   tiles-04   8   '('   residential building
+ 384   tiles-04   9   ')'   residential building
+ 385   tiles-04  10   '*'   residential building
+ 386   tiles-04  11   '+'   residential building
+ 387   tiles-04  12   ','   residential building
+ 388   tiles-04  13   '-'   residential building
+ 389   tiles-04  14   '.'   residential building
+ 390   tiles-04  15   '/'   residential building
+ 391   tiles-04  16   '0'   residential building
+ 392   tiles-04  17   '1'   residential building
+ 393   tiles-04  18   '2'   residential building
+ 394   tiles-04  19   '3'   residential building
+ 395   tiles-04  20   '4'   residential building
+ 396   tiles-04  21   '5'   residential building
+ 397   tiles-04  22   '6'   residential building
+ 398   tiles-04  23   '7'   residential building
+ 399   tiles-04  24   '8'   residential building
+ 400   tiles-04  25   '9'   residential building
+ 401   tiles-04  26   ':'   residential building
+ 402   tiles-04  27   ';'   residential building
+ 403   tiles-04  28   '<'   residential building
+ 404   tiles-04  29   '='   residential building
+ 405   tiles-04  30   '>'   residential building
+ 406   tiles-04  31   '?'   residential building
+ 407   tiles-04  32   '@'   residential building
+ 408   tiles-04  33   'A'   residential building
+ 409   tiles-04  34   'B'   hospital
+ 410   tiles-04  35   'C'   residential building
+ 411   tiles-04  36   'D'   residential building
+ 412   tiles-04  37   'E'   residential building
+ 413   tiles-04  38   'F'   residential building
+ 414   tiles-04  39   'G'   residential building
+ 415   tiles-04  40   'H'   residential building
+ 416   tiles-04  41   'I'   residential building
+ 417   tiles-04  42   'J'   residential building
+ 418   tiles-04  43   'K'   church
+ 419   tiles-04  44   'L'   residential building
+ 420   tiles-04  45   'M'   residential building
+ 421   tiles-04  46   'N'   residential building
+ 422   tiles-04  47   'O'   residential building
+ 423   tiles-04  48   'P'   commercial building
+ 424   tiles-04  49   'Q'   commercial building
+ 425   tiles-04  50   'R'   commercial building
+ 426   tiles-04  51   'S'   commercial building
+ 427   tiles-04  52   'T'   commercial zone (empty)
+ 428   tiles-04  53   'U'   commercial building
+ 429   tiles-04  54   'V'   commercial building
+ 430   tiles-04  55   'W'   commercial building
+ 431   tiles-04  56   'X'   commercial building
+ 432   tiles-04  57   'Y'   commercial building
+ 433   tiles-04  58   'Z'   commercial building
+ 434   tiles-04  59   '['   commercial building
+ 435   tiles-04  60   '\'   commercial building
+ 436   tiles-04  61   ']'   commercial building
+ 437   tiles-04  62   '^'   commercial building
+ 438   tiles-04  63   '_'   commercial building
+ 439   tiles-04  64   '`'   commercial building
+ 440   tiles-04  65   'a'   commercial building
+ 441   tiles-04  66   'b'   commercial building
+ 442   tiles-04  67   'c'   commercial building
+ 443   tiles-04  68   'd'   commercial building
+ 444   tiles-04  69   'e'   commercial building
+ 445   tiles-04  70   'f'   commercial building
+ 446   tiles-04  71   'g'   commercial building
+ 447   tiles-04  72   'h'   commercial building
+ 448   tiles-04  73   'i'   commercial building
+ 449   tiles-04  74   'j'   commercial building
+ 450   tiles-04  75   'k'   commercial building
+ 451   tiles-04  76   'l'   commercial building
+ 452   tiles-04  77   'm'   commercial building
+ 453   tiles-04  78   'n'   commercial building
+ 454   tiles-04  79   'o'   commercial building
+ 455   tiles-04  80   'p'   commercial building
+ 456   tiles-04  81   'q'   commercial building
+ 457   tiles-04  82   'r'   commercial building
+ 458   tiles-04  83   's'   commercial building
+ 459   tiles-04  84   't'   commercial building
+ 460   tiles-04  85   'u'   commercial building
+ 461   tiles-04  86   'v'   commercial building
+ 462   tiles-04  87   'w'   commercial building
+ 463   tiles-04  88   'x'   commercial building
+ 464   tiles-04  89   'y'   commercial building
+ 465   tiles-04  90   'z'   commercial building
+ 466   tiles-04  91   '{'   commercial building
+ 467   tiles-04  92   '|'   commercial building
+ 468   tiles-04  93   '}'   commercial building
+ 469   tiles-04  94   '~'   commercial building
+ 470   tiles-05   1   '!'   commercial building
+ 471   tiles-05   2   '"'   commercial building
+ 472   tiles-05   3   '#'   commercial building
+ 473   tiles-05   4   '$'   commercial building
+ 474   tiles-05   5   '%'   commercial building
+ 475   tiles-05   6   '&'   commercial building
+ 476   tiles-05   7   '''   commercial building
+ 477   tiles-05   8   '('   commercial building
+ 478   tiles-05   9   ')'   commercial building
+ 479   tiles-05  10   '*'   commercial building
+ 480   tiles-05  11   '+'   commercial building
+ 481   tiles-05  12   ','   commercial building
+ 482   tiles-05  13   '-'   commercial building
+ 483   tiles-05  14   '.'   commercial building
+ 484   tiles-05  15   '/'   commercial building
+ 485   tiles-05  16   '0'   commercial building
+ 486   tiles-05  17   '1'   commercial building
+ 487   tiles-05  18   '2'   commercial building
+ 488   tiles-05  19   '3'   commercial building
+ 489   tiles-05  20   '4'   commercial building
+ 490   tiles-05  21   '5'   commercial building
+ 491   tiles-05  22   '6'   commercial building
+ 492   tiles-05  23   '7'   commercial building
+ 493   tiles-05  24   '8'   commercial building
+ 494   tiles-05  25   '9'   commercial building
+ 495   tiles-05  26   ':'   commercial building
+ 496   tiles-05  27   ';'   commercial building
+ 497   tiles-05  28   '<'   commercial building
+ 498   tiles-05  29   '='   commercial building
+ 499   tiles-05  30   '>'   commercial building
+ 500   tiles-05  31   '?'   commercial building
+ 501   tiles-05  32   '@'   commercial building
+ 502   tiles-05  33   'A'   commercial building
+ 503   tiles-05  34   'B'   commercial building
+ 504   tiles-05  35   'C'   commercial building
+ 505   tiles-05  36   'D'   commercial building
+ 506   tiles-05  37   'E'   commercial building
+ 507   tiles-05  38   'F'   commercial building
+ 508   tiles-05  39   'G'   commercial building
+ 509   tiles-05  40   'H'   commercial building
+ 510   tiles-05  41   'I'   commercial building
+ 511   tiles-05  42   'J'   commercial building
+ 512   tiles-05  43   'K'   commercial building
+ 513   tiles-05  44   'L'   commercial building
+ 514   tiles-05  45   'M'   commercial building
+ 515   tiles-05  46   'N'   commercial building
+ 516   tiles-05  47   'O'   commercial building
+ 517   tiles-05  48   'P'   commercial building
+ 518   tiles-05  49   'Q'   commercial building
+ 519   tiles-05  50   'R'   commercial building
+ 520   tiles-05  51   'S'   commercial building
+ 521   tiles-05  52   'T'   commercial building
+ 522   tiles-05  53   'U'   commercial building
+ 523   tiles-05  54   'V'   commercial building
+ 524   tiles-05  55   'W'   commercial building
+ 525   tiles-05  56   'X'   commercial building
+ 526   tiles-05  57   'Y'   commercial building
+ 527   tiles-05  58   'Z'   commercial building
+ 528   tiles-05  59   '['   commercial building
+ 529   tiles-05  60   '\'   commercial building
+ 530   tiles-05  61   ']'   commercial building
+ 531   tiles-05  62   '^'   commercial building
+ 532   tiles-05  63   '_'   commercial building
+ 533   tiles-05  64   '`'   commercial building
+ 534   tiles-05  65   'a'   commercial building
+ 535   tiles-05  66   'b'   commercial building
+ 536   tiles-05  67   'c'   commercial building
+ 537   tiles-05  68   'd'   commercial building
+ 538   tiles-05  69   'e'   commercial building
+ 539   tiles-05  70   'f'   commercial building
+ 540   tiles-05  71   'g'   commercial building
+ 541   tiles-05  72   'h'   commercial building
+ 542   tiles-05  73   'i'   commercial building
+ 543   tiles-05  74   'j'   commercial building
+ 544   tiles-05  75   'k'   commercial building
+ 545   tiles-05  76   'l'   commercial building
+ 546   tiles-05  77   'm'   commercial building
+ 547   tiles-05  78   'n'   commercial building
+ 548   tiles-05  79   'o'   commercial building
+ 549   tiles-05  80   'p'   commercial building
+ 550   tiles-05  81   'q'   commercial building
+ 551   tiles-05  82   'r'   commercial building
+ 552   tiles-05  83   's'   commercial building
+ 553   tiles-05  84   't'   commercial building
+ 554   tiles-05  85   'u'   commercial building
+ 555   tiles-05  86   'v'   commercial building
+ 556   tiles-05  87   'w'   commercial building
+ 557   tiles-05  88   'x'   commercial building
+ 558   tiles-05  89   'y'   commercial building
+ 559   tiles-05  90   'z'   commercial building
+ 560   tiles-05  91   '{'   commercial building
+ 561   tiles-05  92   '|'   commercial building
+ 562   tiles-05  93   '}'   commercial building
+ 563   tiles-05  94   '~'   commercial building
+ 564   tiles-06   1   '!'   commercial building
+ 565   tiles-06   2   '"'   commercial building
+ 566   tiles-06   3   '#'   commercial building
+ 567   tiles-06   4   '$'   commercial building
+ 568   tiles-06   5   '%'   commercial building
+ 569   tiles-06   6   '&'   commercial building
+ 570   tiles-06   7   '''   commercial building
+ 571   tiles-06   8   '('   commercial building
+ 572   tiles-06   9   ')'   commercial building
+ 573   tiles-06  10   '*'   commercial building
+ 574   tiles-06  11   '+'   commercial building
+ 575   tiles-06  12   ','   commercial building
+ 576   tiles-06  13   '-'   commercial building
+ 577   tiles-06  14   '.'   commercial building
+ 578   tiles-06  15   '/'   commercial building
+ 579   tiles-06  16   '0'   commercial building
+ 580   tiles-06  17   '1'   commercial building
+ 581   tiles-06  18   '2'   commercial building
+ 582   tiles-06  19   '3'   commercial building
+ 583   tiles-06  20   '4'   commercial building
+ 584   tiles-06  21   '5'   commercial building
+ 585   tiles-06  22   '6'   commercial building
+ 586   tiles-06  23   '7'   commercial building
+ 587   tiles-06  24   '8'   commercial building
+ 588   tiles-06  25   '9'   commercial building
+ 589   tiles-06  26   ':'   commercial building
+ 590   tiles-06  27   ';'   commercial building
+ 591   tiles-06  28   '<'   commercial building
+ 592   tiles-06  29   '='   commercial building
+ 593   tiles-06  30   '>'   commercial building
+ 594   tiles-06  31   '?'   commercial building
+ 595   tiles-06  32   '@'   commercial building
+ 596   tiles-06  33   'A'   commercial building
+ 597   tiles-06  34   'B'   commercial building
+ 598   tiles-06  35   'C'   commercial building
+ 599   tiles-06  36   'D'   commercial building
+ 600   tiles-06  37   'E'   commercial building
+ 601   tiles-06  38   'F'   commercial building
+ 602   tiles-06  39   'G'   commercial building
+ 603   tiles-06  40   'H'   commercial building
+ 604   tiles-06  41   'I'   commercial building
+ 605   tiles-06  42   'J'   commercial building
+ 606   tiles-06  43   'K'   commercial building
+ 607   tiles-06  44   'L'   commercial building
+ 608   tiles-06  45   'M'   commercial building
+ 609   tiles-06  46   'N'   commercial building
+ 610   tiles-06  47   'O'   commercial building
+ 611   tiles-06  48   'P'   commercial building
+ 612   tiles-06  49   'Q'   industrial building
+ 613   tiles-06  50   'R'   industrial building
+ 614   tiles-06  51   'S'   industrial building
+ 615   tiles-06  52   'T'   industrial building
+ 616   tiles-06  53   'U'   industrial zone (empty)
+ 617   tiles-06  54   'V'   industrial building
+ 618   tiles-06  55   'W'   industrial building
+ 619   tiles-06  56   'X'   industrial building
+ 620   tiles-06  57   'Y'   industrial building
+ 621   tiles-06  58   'Z'   industrial building
+ 622   tiles-06  59   '['   industrial building
+ 623   tiles-06  60   '\'   industrial building
+ 624   tiles-06  61   ']'   industrial building
+ 625   tiles-06  62   '^'   industrial building
+ 626   tiles-06  63   '_'   industrial building
+ 627   tiles-06  64   '`'   industrial building
+ 628   tiles-06  65   'a'   industrial building
+ 629   tiles-06  66   'b'   industrial building
+ 630   tiles-06  67   'c'   industrial building
+ 631   tiles-06  68   'd'   industrial building
+ 632   tiles-06  69   'e'   industrial building
+ 633   tiles-06  70   'f'   industrial building
+ 634   tiles-06  71   'g'   industrial building
+ 635   tiles-06  72   'h'   industrial building
+ 636   tiles-06  73   'i'   industrial building
+ 637   tiles-06  74   'j'   industrial building
+ 638   tiles-06  75   'k'   industrial building
+ 639   tiles-06  76   'l'   industrial building
+ 640   tiles-06  77   'm'   industrial building
+ 641   tiles-06  78   'n'   industrial building
+ 642   tiles-06  79   'o'   industrial building
+ 643   tiles-06  80   'p'   industrial building
+ 644   tiles-06  81   'q'   industrial building
+ 645   tiles-06  82   'r'   industrial building
+ 646   tiles-06  83   's'   industrial building
+ 647   tiles-06  84   't'   industrial building
+ 648   tiles-06  85   'u'   industrial building
+ 649   tiles-06  86   'v'   industrial building
+ 650   tiles-06  87   'w'   industrial building
+ 651   tiles-06  88   'x'   industrial building
+ 652   tiles-06  89   'y'   industrial building
+ 653   tiles-06  90   'z'   industrial building
+ 654   tiles-06  91   '{'   industrial building
+ 655   tiles-06  92   '|'   industrial building
+ 656   tiles-06  93   '}'   industrial building
+ 657   tiles-06  94   '~'   industrial building
+ 658   tiles-07   1   '!'   industrial building
+ 659   tiles-07   2   '"'   industrial building
+ 660   tiles-07   3   '#'   industrial building
+ 661   tiles-07   4   '$'   industrial building
+ 662   tiles-07   5   '%'   industrial building
+ 663   tiles-07   6   '&'   industrial building
+ 664   tiles-07   7   '''   industrial building
+ 665   tiles-07   8   '('   industrial building
+ 666   tiles-07   9   ')'   industrial building
+ 667   tiles-07  10   '*'   industrial building
+ 668   tiles-07  11   '+'   industrial building
+ 669   tiles-07  12   ','   industrial building
+ 670   tiles-07  13   '-'   industrial building
+ 671   tiles-07  14   '.'   industrial building
+ 672   tiles-07  15   '/'   industrial building
+ 673   tiles-07  16   '0'   industrial building
+ 674   tiles-07  17   '1'   industrial building
+ 675   tiles-07  18   '2'   industrial building
+ 676   tiles-07  19   '3'   industrial building
+ 677   tiles-07  20   '4'   industrial building
+ 678   tiles-07  21   '5'   industrial building
+ 679   tiles-07  22   '6'   industrial building
+ 680   tiles-07  23   '7'   industrial building
+ 681   tiles-07  24   '8'   industrial building
+ 682   tiles-07  25   '9'   industrial building
+ 683   tiles-07  26   ':'   industrial building
+ 684   tiles-07  27   ';'   industrial building
+ 685   tiles-07  28   '<'   industrial building
+ 686   tiles-07  29   '='   industrial building
+ 687   tiles-07  30   '>'   industrial building
+ 688   tiles-07  31   '?'   industrial building
+ 689   tiles-07  32   '@'   industrial building
+ 690   tiles-07  33   'A'   industrial building
+ 691   tiles-07  34   'B'   industrial building
+ 692   tiles-07  35   'C'   industrial building
+ 693   tiles-07  36   'D'   seaport lot
+ 694   tiles-07  37   'E'   seaport lot
+ 695   tiles-07  38   'F'   seaport lot
+ 696   tiles-07  39   'G'   seaport lot
+ 697   tiles-07  40   'H'   seaport lot
+ 698   tiles-07  41   'I'   seaport
+ 699   tiles-07  42   'J'   seaport lot
+ 700   tiles-07  43   'K'   seaport lot
+ 701   tiles-07  44   'L'   seaport lot
+ 702   tiles-07  45   'M'   seaport lot
+ 703   tiles-07  46   'N'   seaport lot
+ 704   tiles-07  47   'O'   seaport lot
+ 705   tiles-07  48   'P'   seaport lot
+ 706   tiles-07  49   'Q'   seaport lot
+ 707   tiles-07  50   'R'   seaport lot
+ 708   tiles-07  51   'S'   seaport lot
+ 709   tiles-07  52   'T'   airport lot
+ 710   tiles-07  53   'U'   airport lot
+ 711   tiles-07  54   'V'   airport radar
+ 712   tiles-07  55   'W'   airport lot
+ 713   tiles-07  56   'X'   airport lot
+ 714   tiles-07  57   'Y'   airport lot
+ 715   tiles-07  58   'Z'   airport lot
+ 716   tiles-07  59   '['   airport
+ 717   tiles-07  60   '\'   airport lot
+ 718   tiles-07  61   ']'   airport lot
+ 719   tiles-07  62   '^'   airport lot
+ 720   tiles-07  63   '_'   airport lot
+ 721   tiles-07  64   '`'   airport lot
+ 722   tiles-07  65   'a'   airport lot
+ 723   tiles-07  66   'b'   airport lot
+ 724   tiles-07  67   'c'   airport lot
+ 725   tiles-07  68   'd'   airport lot
+ 726   tiles-07  69   'e'   airport lot
+ 727   tiles-07  70   'f'   airport lot
+ 728   tiles-07  71   'g'   airport lot
+ 729   tiles-07  72   'h'   airport lot
+ 730   tiles-07  73   'i'   airport lot
+ 731   tiles-07  74   'j'   airport lot
+ 732   tiles-07  75   'k'   airport lot
+ 733   tiles-07  76   'l'   airport lot
+ 734   tiles-07  77   'm'   airport lot
+ 735   tiles-07  78   'n'   airport lot
+ 736   tiles-07  79   'o'   airport lot
+ 737   tiles-07  80   'p'   airport lot
+ 738   tiles-07  81   'q'   airport lot
+ 739   tiles-07  82   'r'   airport lot
+ 740   tiles-07  83   's'   airport lot
+ 741   tiles-07  84   't'   airport lot
+ 742   tiles-07  85   'u'   airport lot
+ 743   tiles-07  86   'v'   airport lot
+ 744   tiles-07  87   'w'   airport lot
+ 745   tiles-07  88   'x'   coal plant lot
+ 746   tiles-07  89   'y'   coal plant lot
+ 747   tiles-07  90   'z'   coal plant lot
+ 748   tiles-07  91   '{'   coal plant lot
+ 749   tiles-07  92   '|'   coal plant lot
+ 750   tiles-07  93   '}'   coal power plant
+ 751   tiles-07  94   '~'   coal plant lot
+ 752   tiles-08   1   '!'   coal plant lot
+ 753   tiles-08   2   '"'   coal plant lot
+ 754   tiles-08   3   '#'   coal plant lot
+ 755   tiles-08   4   '$'   coal plant lot
+ 756   tiles-08   5   '%'   coal plant lot
+ 757   tiles-08   6   '&'   coal plant lot
+ 758   tiles-08   7   '''   coal plant lot
+ 759   tiles-08   8   '('   coal plant lot
+ 760   tiles-08   9   ')'   coal plant lot
+ 761   tiles-08  10   '*'   fire station lot
+ 762   tiles-08  11   '+'   fire station lot
+ 763   tiles-08  12   ','   fire station lot
+ 764   tiles-08  13   '-'   fire station lot
+ 765   tiles-08  14   '.'   fire station
+ 766   tiles-08  15   '/'   fire station lot
+ 767   tiles-08  16   '0'   fire station lot
+ 768   tiles-08  17   '1'   fire station lot
+ 769   tiles-08  18   '2'   fire station lot
+ 770   tiles-08  19   '3'   police station lot
+ 771   tiles-08  20   '4'   police station lot
+ 772   tiles-08  21   '5'   police station lot
+ 773   tiles-08  22   '6'   police station lot
+ 774   tiles-08  23   '7'   police station
+ 775   tiles-08  24   '8'   police station lot
+ 776   tiles-08  25   '9'   police station lot
+ 777   tiles-08  26   ':'   police station lot
+ 778   tiles-08  27   ';'   police station lot
+ 779   tiles-08  28   '<'   stadium lot
+ 780   tiles-08  29   '='   stadium lot
+ 781   tiles-08  30   '>'   stadium lot
+ 782   tiles-08  31   '?'   stadium lot
+ 783   tiles-08  32   '@'   stadium lot
+ 784   tiles-08  33   'A'   stadium
+ 785   tiles-08  34   'B'   stadium lot
+ 786   tiles-08  35   'C'   stadium lot
+ 787   tiles-08  36   'D'   stadium lot
+ 788   tiles-08  37   'E'   stadium lot
+ 789   tiles-08  38   'F'   stadium lot
+ 790   tiles-08  39   'G'   stadium lot
+ 791   tiles-08  40   'H'   stadium lot
+ 792   tiles-08  41   'I'   stadium lot
+ 793   tiles-08  42   'J'   stadium lot
+ 794   tiles-08  43   'K'   stadium lot
+ 795   tiles-08  44   'L'   stadium lot
+ 796   tiles-08  45   'M'   stadium lot
+ 797   tiles-08  46   'N'   stadium lot
+ 798   tiles-08  47   'O'   stadium lot
+ 799   tiles-08  48   'P'   stadium lot
+ 800   tiles-08  49   'Q'   stadium (in use)
+ 801   tiles-08  50   'R'   stadium lot
+ 802   tiles-08  51   'S'   stadium lot
+ 803   tiles-08  52   'T'   stadium lot
+ 804   tiles-08  53   'U'   stadium lot
+ 805   tiles-08  54   'V'   stadium lot
+ 806   tiles-08  55   'W'   stadium lot
+ 807   tiles-08  56   'X'   stadium lot
+ 808   tiles-08  57   'Y'   stadium lot
+ 809   tiles-08  58   'Z'   stadium lot
+ 810   tiles-08  59   '['   stadium lot
+ 811   tiles-08  60   '\'   nuclear plant lot
+ 812   tiles-08  61   ']'   nuclear plant lot
+ 813   tiles-08  62   '^'   nuclear plant lot
+ 814   tiles-08  63   '_'   nuclear plant lot
+ 815   tiles-08  64   '`'   nuclear plant lot
+ 816   tiles-08  65   'a'   nuclear power plant
+ 817   tiles-08  66   'b'   nuclear plant lot
+ 818   tiles-08  67   'c'   nuclear plant lot
+ 819   tiles-08  68   'd'   nuclear plant lot
+ 820   tiles-08  69   'e'   nuclear plant lot
+ 821   tiles-08  70   'f'   nuclear plant lot
+ 822   tiles-08  71   'g'   nuclear plant lot
+ 823   tiles-08  72   'h'   nuclear plant lot
+ 824   tiles-08  73   'i'   nuclear plant lot
+ 825   tiles-08  74   'j'   nuclear plant lot
+ 826   tiles-08  75   'k'   nuclear plant lot
+ 827   tiles-08  76   'l'   no-power bolt
+ 828   tiles-08  77   'm'   drawbridge, open (horiz)
+ 829   tiles-08  78   'n'   drawbridge, open (horiz)
+ 830   tiles-08  79   'o'   drawbridge, open (horiz)
+ 831   tiles-08  80   'p'   drawbridge, open (horiz)
+ 832   tiles-08  81   'q'   airport radar (anim)
+ 833   tiles-08  82   'r'   airport radar (anim)
+ 834   tiles-08  83   's'   airport radar (anim)
+ 835   tiles-08  84   't'   airport radar (anim)
+ 836   tiles-08  85   'u'   airport radar (anim)
+ 837   tiles-08  86   'v'   airport radar (anim)
+ 838   tiles-08  87   'w'   airport radar (anim)
+ 839   tiles-08  88   'x'   airport radar (anim)
+ 840   tiles-08  89   'y'   fountain (anim)
+ 841   tiles-08  90   'z'   fountain (anim)
+ 842   tiles-08  91   '{'   fountain (anim)
+ 843   tiles-08  92   '|'   fountain (anim)
+ 844   tiles-08  93   '}'   industry flag (anim)
+ 845   tiles-08  94   '~'   industry flag (anim)
+ 846   tiles-09   1   '!'   industry flag (anim)
+ 847   tiles-09   2   '"'   industry flag (anim)
+ 848   tiles-09   3   '#'   industry flag (anim)
+ 849   tiles-09   4   '$'   industry flag (anim)
+ 850   tiles-09   5   '%'   industry flag (anim)
+ 851   tiles-09   6   '&'   industry flag (anim)
+ 852   tiles-09   7   '''   smoke (anim)
+ 853   tiles-09   8   '('   smoke (anim)
+ 854   tiles-09   9   ')'   smoke (anim)
+ 855   tiles-09  10   '*'   smoke (anim)
+ 856   tiles-09  11   '+'   smoke (anim)
+ 857   tiles-09  12   ','   smoke (anim)
+ 858   tiles-09  13   '-'   smoke (anim)
+ 859   tiles-09  14   '.'   smoke (anim)
+ 860   tiles-09  15   '/'   smoke (anim)
+ 861   tiles-09  16   '0'   smoke (anim)
+ 862   tiles-09  17   '1'   smoke (anim)
+ 863   tiles-09  18   '2'   smoke (anim)
+ 864   tiles-09  19   '3'   smoke (anim)
+ 865   tiles-09  20   '4'   smoke (anim)
+ 866   tiles-09  21   '5'   smoke (anim)
+ 867   tiles-09  22   '6'   smoke (anim)
+ 868   tiles-09  23   '7'   smoke (anim)
+ 869   tiles-09  24   '8'   smoke (anim)
+ 870   tiles-09  25   '9'   smoke (anim)
+ 871   tiles-09  26   ':'   smoke (anim)
+ 872   tiles-09  27   ';'   smoke (anim)
+ 873   tiles-09  28   '<'   smoke (anim)
+ 874   tiles-09  29   '='   smoke (anim)
+ 875   tiles-09  30   '>'   smoke (anim)
+ 876   tiles-09  31   '?'   smoke (anim)
+ 877   tiles-09  32   '@'   smoke (anim)
+ 878   tiles-09  33   'A'   smoke (anim)
+ 879   tiles-09  34   'B'   smoke (anim)
+ 880   tiles-09  35   'C'   smoke (anim)
+ 881   tiles-09  36   'D'   smoke (anim)
+ 882   tiles-09  37   'E'   smoke (anim)
+ 883   tiles-09  38   'F'   smoke (anim)
+ 884   tiles-09  39   'G'   coal-plant smoke (anim)
+ 885   tiles-09  40   'H'   coal-plant smoke (anim)
+ 886   tiles-09  41   'I'   coal-plant smoke (anim)
+ 887   tiles-09  42   'J'   coal-plant smoke (anim)
+ 888   tiles-09  43   'K'   coal-plant smoke (anim)
+ 889   tiles-09  44   'L'   coal-plant smoke (anim)
+ 890   tiles-09  45   'M'   coal-plant smoke (anim)
+ 891   tiles-09  46   'N'   coal-plant smoke (anim)
+ 892   tiles-09  47   'O'   coal-plant smoke (anim)
+ 893   tiles-09  48   'P'   coal-plant smoke (anim)
+ 894   tiles-09  49   'Q'   coal-plant smoke (anim)
+ 895   tiles-09  50   'R'   coal-plant smoke (anim)
+ 896   tiles-09  51   'S'   coal-plant smoke (anim)
+ 897   tiles-09  52   'T'   coal-plant smoke (anim)
+ 898   tiles-09  53   'U'   coal-plant smoke (anim)
+ 899   tiles-09  54   'V'   coal-plant smoke (anim)
+ 900   tiles-09  55   'W'   coal-plant smoke (anim)
+ 901   tiles-09  56   'X'   coal-plant smoke (anim)
+ 902   tiles-09  57   'Y'   coal-plant smoke (anim)
+ 903   tiles-09  58   'Z'   coal-plant smoke (anim)
+ 904   tiles-09  59   '['   coal-plant smoke (anim)
+ 905   tiles-09  60   '\'   coal-plant smoke (anim)
+ 906   tiles-09  61   ']'   coal-plant smoke (anim)
+ 907   tiles-09  62   '^'   coal-plant smoke (anim)
+ 908   tiles-09  63   '_'   coal-plant smoke (anim)
+ 909   tiles-09  64   '`'   coal-plant smoke (anim)
+ 910   tiles-09  65   'a'   coal-plant smoke (anim)
+ 911   tiles-09  66   'b'   coal-plant smoke (anim)
+ 912   tiles-09  67   'c'   coal-plant smoke (anim)
+ 913   tiles-09  68   'd'   coal-plant smoke (anim)
+ 914   tiles-09  69   'e'   coal-plant smoke (anim)
+ 915   tiles-09  70   'f'   coal-plant smoke (anim)
+ 916   tiles-09  71   'g'   coal-plant smoke (anim)
+ 917   tiles-09  72   'h'   coal-plant smoke (anim)
+ 918   tiles-09  73   'i'   coal-plant smoke (anim)
+ 919   tiles-09  74   'j'   coal-plant smoke (anim)
+ 920   tiles-09  75   'k'   coal-plant smoke (anim)
+ 921   tiles-09  76   'l'   coal-plant smoke (anim)
+ 922   tiles-09  77   'm'   coal-plant smoke (anim)
+ 923   tiles-09  78   'n'   coal-plant smoke (anim)
+ 924   tiles-09  79   'o'   coal-plant smoke (anim)
+ 925   tiles-09  80   'p'   coal-plant smoke (anim)
+ 926   tiles-09  81   'q'   coal-plant smoke (anim)
+ 927   tiles-09  82   'r'   coal-plant smoke (anim)
+ 928   tiles-09  83   's'   coal-plant smoke (anim)
+ 929   tiles-09  84   't'   coal-plant smoke (anim)
+ 930   tiles-09  85   'u'   coal-plant smoke (anim)
+ 931   tiles-09  86   'v'   coal-plant smoke (anim)
+ 932   tiles-09  87   'w'   stadium game (anim)
+ 933   tiles-09  88   'x'   stadium game (anim)
+ 934   tiles-09  89   'y'   stadium game (anim)
+ 935   tiles-09  90   'z'   stadium game (anim)
+ 936   tiles-09  91   '{'   stadium game (anim)
+ 937   tiles-09  92   '|'   stadium game (anim)
+ 938   tiles-09  93   '}'   stadium game (anim)
+ 939   tiles-09  94   '~'   stadium game (anim)
+ 940   tiles-10   1   '!'   stadium game (anim)
+ 941   tiles-10   2   '"'   stadium game (anim)
+ 942   tiles-10   3   '#'   stadium game (anim)
+ 943   tiles-10   4   '$'   stadium game (anim)
+ 944   tiles-10   5   '%'   stadium game (anim)
+ 945   tiles-10   6   '&'   stadium game (anim)
+ 946   tiles-10   7   '''   stadium game (anim)
+ 947   tiles-10   8   '('   stadium game (anim)
+ 948   tiles-10   9   ')'   drawbridge, open (vert)
+ 949   tiles-10  10   '*'   drawbridge, open (vert)
+ 950   tiles-10  11   '+'   drawbridge, open (vert)
+ 951   tiles-10  12   ','   drawbridge, open (vert)
+ 952   tiles-10  13   '-'   nuclear swirl (anim)
+ 953   tiles-10  14   '.'   nuclear swirl (anim)
+ 954   tiles-10  15   '/'   nuclear swirl (anim)
+ 955   tiles-10  16   '0'   nuclear swirl (anim)
+ 956   tiles-10  17   '1'   nuclear swirl (anim)
+ 957   tiles-10  18   '2'   nuclear swirl (anim)
+ 958   tiles-10  19   '3'   nuclear swirl (anim)
+ 959   tiles-10  20   '4'   nuclear swirl (anim)
+ 960   tiles-10  21   '5'   sprite: train
+ 961   tiles-10  22   '6'   sprite: helicopter
+ 962   tiles-10  23   '7'   sprite: airplane
+ 963   tiles-10  24   '8'   sprite: ship
+ 964   tiles-10  25   '9'   sprite: monster
+ 965   tiles-10  26   ':'   sprite: tornado
+ 966   tiles-10  27   ';'   TOOLBAR: residential villa
+ 967   tiles-10  28   '<'   TOOLBAR: commercial shop
+ 968   tiles-10  29   '='   TOOLBAR: industrial factory

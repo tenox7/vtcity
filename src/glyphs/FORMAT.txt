@@ -1,0 +1,141 @@
+VT City tile glyph files -- format specification
+=================================================
+
+Audience: an AI agent or programmer that needs to READ, MODIFY, or WRITE the
+tile art in this directory without necessarily using vtfontmaker.
+
+This directory holds the hand-editable source for VT City's tile bitmaps:
+
+    tiles-00.vtfont .. tiles-10.vtfont   the art, one file ("page") per 94 tiles
+    INDEX.txt                            flat map: tile -> page/glyph/char/name
+    FORMAT.txt                           this file
+
+Each .vtfont file is a DEC DECDLD soft-font download string (the format the
+`vtfontmaker` editor reads/writes). The game does NOT read these at runtime;
+they are compiled into src/headers/vt_tiles.h by the host tool `mktileset`
+(`make tileset`). The authoritative reader/writer is read_page()/write_page()
+in ../mktileset.c -- consult it if anything here is ambiguous.
+
+
+1. What a tile is
+-----------------
+A tile is a 16x16 1-bit bitmap. Bit = 1 means an inked (drawn/foreground)
+pixel; 0 means background. (The game renders tiles in reverse video -- white
+paper, black ink -- but in these files 1 is simply "the drawn pixel".)
+
+There are 969 tiles, id 0..968:
+    0   .. 959   map tiles (terrain, roads, zones, buildings, animation...)
+    960 .. 965   moving-object sprites (train, copter, plane, ship, monster, tornado)
+    966 .. 968   toolbar-only icons (residential villa, commercial shop, industrial factory)
+
+INDEX.txt names every tile. The names come from the Micropolis tile constants
+in ../headers/sim.h.
+
+
+2. Which glyph is which tile
+----------------------------
+A DECDLD soft font holds at most 94 glyphs, so the tiles are paged:
+
+    file tiles-PP.vtfont  holds tiles [PP*94 .. PP*94+93]   (last page is short)
+    glyph N (1-based) in that file  =  tile  PP*94 + (N - 1)
+
+Inverse, for a tile id T:
+    page  = T / 94          -> file tiles-<page, 2 digits>.vtfont
+    glyph = T % 94 + 1       (1-based position within that file)
+    char  = 33 + T % 94      (the character vtfontmaker shows for that glyph)
+
+Example: tile 750 (coal power plant) -> 750/94 = 7, 750%94 = 92
+         -> tiles-07.vtfont, glyph 93, char '}'.
+
+
+3. File structure
+-----------------
+    <comment prefix>            ; lines, human notes, IGNORE when parsing
+    ESC P <params> { <name> <sixel body> ESC \
+    <trailing whitespace/newline>
+
+  * ESC is byte 0x1B. "ESC P" (0x1B 0x50) starts the DCS; "ESC \" (0x1B 0x5C)
+    ends it. Everything before "ESC P" is a comment and must be ignored.
+  * <params> is always:  1;1;0;16;0;2;16;0
+        Pfn=1  Pcn=1  Pe=0  Pcmw=16  Pss=0  Pu=2  Pcmh=16  Pcss=0
+    The two that matter for decoding are Pcmw=16 (cell width) and Pcmh=16
+    (cell height). Pcn=1 is why glyph 1 = char '!' (33).
+  * <name> is "<space>@" (0x20 0x40) -- the DRCS charset name; skip it.
+  * <sixel body> is the glyph data (section 4).
+
+  Robustness: a strict reader should accept the 7-bit form written here
+  (ESC P ... ESC \). vtfontmaker CAN also emit 8-bit C1 controls (DCS = 0x90,
+  ST = 0x9C) if its "8-bit controls" option is toggled; handle those too if you
+  want to be safe. Whitespace (newlines, spaces) anywhere in the sixel body is
+  insignificant -- skip it. This writer puts each glyph on its own line for
+  readability.
+
+
+4. Sixel body encoding
+----------------------
+The body is a run of glyphs separated by ';'. Each glyph is a 16x16 bitmap
+encoded as sixel "bands":
+
+  * A band encodes 6 pixel rows for all 16 columns, left to right.
+  * Bands are separated by '/'. Band 0 = rows 0..5, band 1 = rows 6..11,
+    band 2 = rows 12..15 (only 4 rows used; the top 4 of its 6 bits).
+    So each glyph = 16 chars '/' 16 chars '/' 16 chars.
+  * Each character encodes ONE column of up to 6 pixels:
+        value = char - 63           (char is 0x3F '?' .. 0x7E '~', value 0..63)
+        for i in 0..5:  pixel at (row = band*6 + i, this column) = (value >> i) & 1
+    Bit 0 (LSB) is the TOP pixel of the band; bit 5 is the bottom.
+
+  Per-character examples:
+        '?' (0x3F) value 0   -> column all clear
+        '~' (0x7E) value 63  -> column all 6 rows set
+        'A' (0x41) value 2   -> only row (band*6 + 1) set
+        'C' (0x43) value 4   -> only row (band*6 + 2) set
+
+Decode recipe (one glyph -> pixel[16][16], all zero to start):
+    band = 0; col = 0
+    for each char c in the glyph's data:
+        if c == '/':  band += 1; col = 0; continue
+        if c is whitespace: continue
+        v = c - 63
+        for i in 0..5:
+            r = band*6 + i
+            if r < 16 and (v >> i) & 1:  pixel[r][col] = 1
+        col += 1
+
+Encode recipe (pixel[16][16] -> one glyph's data):
+    for band in 0,1,2:
+        if band > 0: emit '/'
+        for col in 0..15:
+            v = 0
+            for i in 0..5:
+                r = band*6 + i
+                if r < 16 and pixel[r][col]:  v |= (1 << i)
+            emit char (v + 63)
+    (glyphs joined by ';', wrapped as in section 3)
+
+
+5. Editing rules
+----------------
+  * Edit PIXELS only. Do not change the glyph count or ordering of a page --
+    glyph K must stay tile PP*94+(K-1). Extra glyphs past a page's tile range
+    are ignored on import; missing glyphs leave the existing art unchanged.
+  * The cell is 16x16. If you re-save with a different Pcmw/Pcmh, mktileset
+    nearest-resamples the glyph to 16x16, so keep 16x16 for fidelity.
+  * Comment lines (before "ESC P") are free text; keep or rewrite them.
+  * Do NOT edit ../headers/vt_tiles.h -- it is generated from these files.
+
+
+6. Applying changes
+-------------------
+    cd ..                      # the src/ directory
+    make tileset               # overlay these pages onto the base art -> vt_tiles.h
+    make                       # rebuild the game
+
+  Under the hood:
+    mktileset -f glyphs -o headers/vt_tiles.h ...   reads every page here
+    mktileset -editfont glyphs                      re-seeds these pages from
+                                                    the original art (RESETS edits)
+
+  Note: at runtime the game splits each 16x16 tile into two 8x16 half-cells
+  (a tile spans two terminal character positions). That split is done in the
+  game, not here -- in these files a tile is always one whole 16x16 glyph.
