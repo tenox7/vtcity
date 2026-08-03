@@ -45,15 +45,22 @@ resdata: genres
 	./genres headers/res_data.h res=../res city=../cities
 
 # Regenerate headers/vt_tiles.h (tile bitmaps + half-tile tables) from the
-# original Micropolis XPM art in priorart/.  The header is committed, so a
-# normal build never needs priorart or this tool.
+# original Micropolis XPM art in priorart/, overlaying any hand-edited tiles
+# from the glyphs/ pages.  The header is committed, so a normal build never
+# needs priorart or this tool.
 mktileset: mktileset.c
 	$(CC) -O -o mktileset mktileset.c
 
 tileset: mktileset
-	./mktileset -o headers/vt_tiles.h -d ../fontdemo
+	./mktileset -o headers/vt_tiles.h -f glyphs -d ../fontdemo
+
+# Re-seed the glyphs/ pages from the current art (run once to create them, or
+# to reset).  Each glyphs/tiles-NN.vtfont holds 94 tiles as a soft font you
+# edit with:  vtfontmaker glyphs/tiles-NN.vtfont
+editfont: mktileset
+	./mktileset -editfont glyphs
 
 clean:
 	rm -f *.o vtcity genres mktileset core
 
-.PHONY: all clean resdata tileset
+.PHONY: all clean resdata tileset editfont

@@ -7,6 +7,7 @@
 
 #include "sim.h"
 #include "vt.h"
+#include "vt_tiles.h"		/* VT_UI_* icon ids */
 
 extern int DoTool(SimView *view, short tool, short x, short y);
 extern int setWandState(SimView *view, short state);
@@ -27,9 +28,9 @@ typedef struct {
 #define SPRITE_TILE(n) (960 + (n))	/* VT_NTILE + index, see vt_tiles.h */
 
 static ToolBtn toolbar[] = {
-  /* row 0: zones            */ { residentialState, 'R', "R",  249 },	/* house */
-                                { commercialState,  'C', "C",  436 },	/* storefront */
-                                { industrialState,  'I', "I",  625 },	/* factory + stack */
+  /* row 0: zones            */ { residentialState, 'R', "R",  VT_UI_VILLA },
+                                { commercialState,  'C', "C",  VT_UI_SHOP },
+                                { industrialState,  'I', "I",  VT_UI_FACTORY },
   /* row 1: services + query */ { fireState,        'F', "F",  765 },
                                 { queryState,       'Q', "??", -1  },
                                 { policeState,      'P', "P",  774 },
