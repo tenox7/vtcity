@@ -8,6 +8,9 @@ Micropolis tile bitmaps: one 16×16 tile splits into two 8×16 halves.
 
 ![kamakura on a VT420](screenshots/kamakura.png)
 
+You may also like [ttycity](https://github.com/tenox7/ttycity) — the same game
+for ordinary terminals, with ncurses color, unicode or ASCII graphics.
+
 The terminal's 94 DRCS slots are managed as a **streaming glyph cache**: tile
 art is downloaded on demand, one DECDLD character (~40 bytes) at a time as the
 map scrolls, most-needed first, and cells whose glyph is still queued borrow
